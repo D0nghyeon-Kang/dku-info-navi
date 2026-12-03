@@ -3,6 +3,11 @@
 </p>
 
 <p align="center">
+  <a href="docs/assets/demo.mp4"><img src="https://img.shields.io/badge/시연_영상-55초-0054A6?style=for-the-badge&logo=youtube&logoColor=white" alt="시연 영상"></a>
+  <a href="brand/brand-guidelines.pdf"><img src="https://img.shields.io/badge/브랜드_가이드-PDF-191F28?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="브랜드 가이드"></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
@@ -59,6 +64,8 @@
     <td width="50%"><img src="docs/assets/screens/06-site-numbers.png" alt="데이터"><p align="center"><sub><b>⑦ 데이터</b> — 에타 질문 112건을 주별·분야별로 집계</sub></p></td>
   </tr>
 </table>
+
+<p align="center">▶ 전체 흐름은 <a href="docs/assets/demo.mp4"><b>시연 영상(55초)</b></a>에서 볼 수 있어요.</p>
 
 ### 📱 모바일
 
@@ -239,7 +246,8 @@ data/
   kb.json             지식베이스 JSON
   cards/              게시글 재구성 카드 PNG 112장 (투명 배경, PPT·영상용)
 brand/                로고(SVG·PNG, 앱 아이콘, 파비콘)와 브랜드 가이드 PDF
-docs/                 README 이미지, 지식베이스 근거 페이지 목록(sources.md)
+docs/                 README 이미지, 시연 영상(assets/demo.mp4), 지식베이스 근거 페이지 목록(sources.md)
+tools/video/          시연 영상 제작 스크립트 (앱 촬영 · 장면 렌더 · 배경음)
 tests/                검색 정확도 · AI 함수 테스트
 build.py · dev.mjs    빌드 · 로컬 개발 서버
 ```

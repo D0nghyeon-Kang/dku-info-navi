@@ -33,6 +33,11 @@
 ## 폴더 구조
 
 ```
+site/                 소개 사이트 (design-taste-frontend 스킬로 디자인, 게이트 통과)
+  index.html          히어로 · 앱 화면(app-frame) · 작동 방식 · 데이터 · English · 자주 묻는 질문
+  app/                사이트에서 '질문하기'로 여는 앱 사본
+  assets/             스킬 키트에서 이 페이지가 실제로 쓰는 28개 파일만
+  fonts/              Geist, Geist Mono, Pretendard(이 페이지 글자만 남긴 서브셋)
 app/                  배포용 웹앱 (index.html 한 파일 + Pretendard 폰트)
 intro/                시연 영상·발표용 인트로 애니메이션 (게시글 카드가 쌓이는 장면 → 통계)
 src/
@@ -53,6 +58,7 @@ build.py              템플릿 + 데이터 → app/index.html, intro/index.html
 ## 실행
 
 ```bash
+python3 -m http.server -d site # http://localhost:8000 에서 소개 사이트 열기
 python3 build.py              # app/index.html, intro/index.html 다시 만들기
 node tests/search.test.js     # 검색 정확도 확인
 python3 -m http.server -d app # http://localhost:8000 에서 앱 열기
@@ -65,6 +71,14 @@ python3 -m http.server -d app # http://localhost:8000 에서 앱 열기
 - 실제 에타 질문 112건 중 **105건(93.8%)** 이 경로 카드로 연결
 - 영어 질문 12건 중 **12건** 정답 카드
 - 미연결 7건(총장상 혜택, 수상이력, 빨간버스 예약 등)은 '못 찾은 질문' 기능 시연에 사용
+
+## 소개 사이트 (site/)
+
+`design-taste-frontend` 스킬(tasteskill 2.5.1)의 절차로 만들었어요. 종류는 software, 배치는 스킬이 무작위로 뽑은 것(히어로 collage, nav-mega, close-type, footer-columns, dark-band, tonal 버튼, ring 마크, 카운터 롤 모먼트)이고, 색은 단국 블루(#0054a6) 하나예요.
+
+- 스킬 게이트: `GATE: PASS` (waiver 5건: 키트 목업 버튼 판정, 다이어그램 시작 애니메이션·캡션, 한글 h1 스트레스 테스트 2건)
+- 성능 검사: 0 FAIL (Pretendard를 페이지 글자 275자로 서브셋해 폰트 2MB → 50KB)
+- 레이아웃 검사: 1440 · 1024 · 820 · 768 · 390 모두 통과
 
 ## 데이터와 한계
 

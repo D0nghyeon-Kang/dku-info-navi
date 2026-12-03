@@ -23,7 +23,7 @@
 ## 무엇을 하나
 
 - **경로 카드**: 질문 → 정거장(메뉴)을 번호로 이은 노선도 + 바로가기 링크 + 담당 부서
-- **빠른 답변 → AI 답변**: 규칙(키워드) 검색으로 먼저 답하고, 애매할 때만 AI가 질문을 이해해 **공식 경로 목록 안에서만** 골라요. 답을 지어내지 않아요.
+- **빠른 답변 → AI 답변**: 규칙(키워드) 검색으로 먼저 답하고, 애매할 때만 AI(Gemini, 서버리스 함수)가 질문을 이해해 **공식 경로 목록 안에서만** 골라요. 답을 지어내지 않아요.
 - **공식 확인 / 확인 필요 상태 점**: 공식 홈페이지에 경로가 적힌 항목은 ● 공식 확인, 없는 항목은 지어내지 않고 ● 확인 필요 + 문의처 안내
 - **이번 달 많이 묻는 질문**: 에타 데이터의 시기별 패턴으로 달마다 바뀌는 추천 칩
 - **못 찾은 질문 모으기**: 답이 없던 질문을 익명으로 모아 다음 업데이트·학교 FAQ 개선 리포트에 활용
@@ -55,19 +55,42 @@ data/
 tests/search.test.js  검색 정확도 테스트
 docs/sources.md       지식베이스 근거가 된 공식 페이지 목록
 brand/                단답 로고(SVG·PNG, 앱 아이콘, 파비콘)와 브랜드 가이드 PDF
-build.py              템플릿 + 데이터 → app/index.html, intro/index.html
+build.py              템플릿 + 데이터 → app/, site/app/, site/api/_kb.js, intro/
+dev.mjs               로컬 개발 서버 (사이트 + /api/ask)
+site/api/ask.js       AI 함수 (Vercel 서버리스, Gemini)
 ```
 
 ## 실행
 
 ```bash
-python3 -m http.server -d site # http://localhost:8000 에서 소개 사이트 열기
-python3 build.py              # app/index.html, intro/index.html 다시 만들기
+python3 build.py              # app/, site/app/, site/api/_kb.js 다시 만들기
 node tests/search.test.js     # 검색 정확도 확인
-python3 -m http.server -d app # http://localhost:8000 에서 앱 열기
+node tests/api.test.mjs       # AI 함수 확인 (Gemini 응답은 가짜로 대체)
+node dev.mjs                  # http://localhost:8000 에서 사이트 + 앱 + AI 함수 함께 열기
 ```
 
-외부 서버나 API 키 없이 브라우저만으로 돌아가요. AI 답변과 '못 찾은 질문' 공유 저장은 Claude 아티팩트 런타임(`claude.use("sample")`, `claude.use("db")`)이 있을 때만 켜지고, 없으면 규칙 검색과 기기 내 저장으로 자동 대체돼요.
+`dev.mjs`는 키 없이 실행하면 키워드 검색만 동작해요. 로컬에서 진짜 AI까지 보려면 키를 환경변수로 넣어요.
+
+```bash
+GEMINI_API_KEY=발급받은키 node dev.mjs          # macOS / Linux
+set "GEMINI_API_KEY=발급받은키" && node dev.mjs # Windows 명령 프롬프트
+```
+
+## AI 답변이 동작하는 방식
+
+1. 키워드 검색으로 확실한 경로(점수 10 이상)를 찾으면 바로 **빠른 답변**을 보여줘요. AI를 부르지 않아 빠르고 비용이 없어요.
+2. 애매한 질문은 `site/api/ask.js`(서버리스 함수)로 보내요. 함수가 Gemini에 34개 경로 목록과 질문을 주고, **목록에 있는 id만** 고르게 해요. 목록에 없는 id는 서버에서 버려요.
+3. AI는 학생 언어로 한두 문장 안내를 쓰고, 앱은 그 아래에 고른 경로 카드를 보여줘요. **AI 답변** 표시가 붙어요.
+4. AI 키는 서버 환경변수(`GEMINI_API_KEY`)에만 있고 브라우저로 내려가지 않아요. 질문은 200자까지, IP당 분당 12회로 제한해요. 함수가 없거나 실패하면 키워드 검색 결과로 자동 대체돼요.
+
+모델은 기본 `gemini-3.5-flash-lite`이고, 환경변수 `GEMINI_MODEL`로 바꿀 수 있어요. Claude 아티팩트 안에서 열면 Gemini 대신 아티팩트 런타임(`claude.use("sample")`)을 써요.
+
+## 배포 (Vercel)
+
+1. [vercel.com](https://vercel.com)에 GitHub 계정으로 가입하고 **Add New → Project**에서 이 저장소를 가져와요.
+2. **Root Directory**를 `site`로 지정해요. 빌드 설정은 그대로 둬요(정적 파일 + `api/` 함수).
+3. **Environment Variables**에 `GEMINI_API_KEY`를 넣어요. 키는 [Google AI Studio](https://aistudio.google.com/apikey)에서 발급해요.
+4. Deploy. 배포 주소의 `/api/ask`를 열어 `{"ai":true}`가 보이면 AI가 켜진 거예요.
 
 ## 검증 결과 (tests/search.test.js)
 

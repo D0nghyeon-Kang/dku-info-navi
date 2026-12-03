@@ -1,5 +1,6 @@
 """앱·인트로 HTML을 다시 만든다.
-- app/index.html   ← src/app_template.html + src/kb.py (지식베이스)
+- app/index.html, site/app/index.html ← src/app_template.html + src/kb.py (지식베이스)
+- site/api/_kb.js  ← src/kb.py (AI 함수가 고를 수 있는 경로 목록)
 - intro/index.html ← src/intro_template.html + data/summary.json
 사용: python3 build.py
 """
@@ -15,6 +16,10 @@ assert len({k["id"] for k in KB}) == len(KB), "지식베이스 id 중복"
 (ROOT / "data" / "kb.json").write_text(json.dumps(KB, ensure_ascii=False, indent=1), encoding="utf-8")
 app = (ROOT / "src" / "app_template.html").read_text(encoding="utf-8").replace("__KB__", embed(KB))
 (ROOT / "app" / "index.html").write_text(app, encoding="utf-8")
+(ROOT / "site" / "app" / "index.html").write_text(app, encoding="utf-8")
+(ROOT / "site" / "api" / "_kb.js").write_text(
+    "// build.py 가 만든 파일이에요. 직접 고치지 말고 src/kb.py 를 고친 뒤 build.py 를 실행하세요.\nexport const KB = "
+    + json.dumps([{k: e[k] for k in ("id", "t", "kw")} for e in KB], ensure_ascii=False) + ";\n", encoding="utf-8")
 summary = json.loads((ROOT / "data" / "summary.json").read_text(encoding="utf-8"))
 intro = (ROOT / "src" / "intro_template.html").read_text(encoding="utf-8").replace("__DATA__", embed(summary))
 (ROOT / "intro" / "index.html").write_text(intro, encoding="utf-8")

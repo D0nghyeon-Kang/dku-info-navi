@@ -53,6 +53,8 @@
 @font-face { font-family: "Pretendard Variable"; src: url("fonts/PretendardVariable-subset.woff2") format("woff2-variations"); font-weight: 45 920; font-display: swap; unicode-range: U+1100-11FF, U+3130-318F, U+AC00-D7AF, U+3000-303F, U+FF00-FFEF; }
  .hl { color: var(--p-accent); }
 .logo-lockup { display: block; width: auto; }
+.ground-inverse .hl { color: #8fbcf0; }
+.en-tag { font: 600 clamp(1.25rem, 2vw, 1.5rem)/1.3 var(--font-display); letter-spacing: -0.02em; }
 :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 { word-break: keep-all; }
 :lang(ko) p, :lang(ko) li, :lang(ko) dd { word-break: keep-all; }
 /* hero window: the app's own question list, drawn by hand (layout demo pieces) */
@@ -149,7 +151,7 @@
               <p class="t-label">질문하기</p>
               <a href="#app">경로 카드<span>메뉴 순서와 바로가기</span></a>
               <a href="#how">빠른 답변과 AI<span>공식 경로 안에서만 골라요</span></a>
-              <a href="#english">English<span>Ask in English</span></a>
+              <a href="#english">English<span>Ask Dan in English</span></a>
             </div>
             <div class="menu-col span-3">
               <p class="t-label">근거</p>
@@ -334,14 +336,15 @@
       <div class="grid fill">
         <div class="span-5 stack-6">
           <h2 id="english-h">English로 물어도 같은 경로가 나와요</h2>
-          <p class="t-lead">유학생이 영어로 물으면 화면이 영어로 바뀌고, 메뉴 이름과 안내도 영어로 보여줘요.</p>
+          <p class="t-lead">영어 화면에서는 이름이 Ask Dan으로 바뀌어요. 유학생이 영어로 물으면 메뉴 이름과 안내도 영어로 보여줘요.</p>
+          <p class="en-tag" lang="en">Ask <span class="hl">Dan</span> — every Dankook <span class="hl">answer</span>, right here.</p>
           <p>메뉴 이름은 한국어 화면에서 찾을 수 있도록 순서를 그대로 지켜요. 외국인 유학생 문의처는 국제처 이메일로 안내해요.</p>
-          <a class="link" href="app/index.html">Ask in English</a>
+          <a class="link" href="app/index.html">Ask Dan in English</a>
         </div>
         <div class="frame frame--split frame--lit span-6 start-7" style="--frag: #ffffff">
           <div class="stage stage--fade-b"><div class="at-rise to-edge fit" style="--fit-max:400px;--ax:max(24px, 50% - 200px);--ay:56px;--ay-sm:24px" data-ui-loop>
             <div class="ui ui-panel ui-chat" data-ui="chat" lang="en">
-              <div class="ui-head"><span class="ui-agent" aria-hidden="true"></span><div class="ui-title">Where? DKU</div><span class="ui-chat__online">Quick answer</span><span class="ui-spacer"></span></div>
+              <div class="ui-head"><span class="ui-agent" aria-hidden="true"></span><div class="ui-title">Ask Dan</div><span class="ui-chat__online">Quick answer</span><span class="ui-spacer"></span></div>
               <div class="ui-chat__body">
                 <div class="ui-chat__day">4 December</div>
                 <div class="ui-msg ui-msg--me" data-chat-q><span class="ui-msg__text">How do I get my TOEIC fee refunded?</span></div>
@@ -421,7 +424,7 @@
         </div>
         <div class="span-2 footer__col"><h3>도우미</h3><ul><li><a href="#app">경로 카드</a></li><li><a href="#how">작동 방식</a></li></ul></div>
         <div class="span-2 footer__col"><h3>데이터</h3><ul><li><a href="#numbers">에타 질문 112건</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>English</h3><ul><li><a href="#english">Ask in English</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>English</h3><ul><li><a href="#english">Ask Dan in English</a></li></ul></div>
         <div class="span-2 footer__col"><h3>질문</h3><ul><li><a href="#faq">자주 묻는 질문</a></li></ul></div>
       </div>
       <div class="footer__legal">

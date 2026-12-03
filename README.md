@@ -1,4 +1,4 @@
-# 어디서봐 — DKU 정보 내비 (Where? DKU Info Navi)
+# 단답 — 단국대에 대한 모든 답은 여기서 (Dandap)
 
 > "졸업요건 어디서 봐요?" — 단국대 정보가 **어디에 있는지, 몇 번 클릭이면 되는지** 노선도처럼 알려주는 한/영 AI 도우미
 
@@ -52,6 +52,7 @@ data/
   cards/              게시글 재구성 카드 PNG 112장 (투명 배경, PPT·영상용)
 tests/search.test.js  검색 정확도 테스트
 docs/sources.md       지식베이스 근거가 된 공식 페이지 목록
+brand/                단답 로고(SVG·PNG, 앱 아이콘, 파비콘)와 브랜드 가이드 PDF
 build.py              템플릿 + 데이터 → app/index.html, intro/index.html
 ```
 

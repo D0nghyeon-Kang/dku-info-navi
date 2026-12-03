@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>어디서봐: 단국대 학생을 위한 학사 정보 길찾기 도우미</title>
+<title>단답: 단국대에 대한 모든 답은 여기서</title>
 <meta name="description" content="졸업요건, 계절학기, 토익 환급처럼 자주 헤매는 단국대 정보를 포털·웹정보·영웅스토리 중 어디서 몇 번 클릭하면 되는지 경로로 보여줘요.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="어디서봐: 단국대 학사 정보 길찾기 도우미">
+<meta property="og:title" content="단답: 단국대에 대한 모든 답은 여기서">
 <meta property="og:description" content="질문 하나에 메뉴 경로, 바로가기, 담당 부서까지. 한국어와 영어로 써요.">
 <meta property="og:image" content="share.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -51,6 +51,8 @@
 @font-face { font-family: "Geist"; src: url("fonts/Geist-Variable.woff2") format("woff2-variations"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "Geist Mono"; src: url("fonts/GeistMono-Variable.woff2") format("woff2-variations"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "Pretendard Variable"; src: url("fonts/PretendardVariable-subset.woff2") format("woff2-variations"); font-weight: 45 920; font-display: swap; unicode-range: U+1100-11FF, U+3130-318F, U+AC00-D7AF, U+3000-303F, U+FF00-FFEF; }
+ .hl { color: var(--p-accent); }
+.logo-lockup { display: block; width: auto; }
 :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 { word-break: keep-all; }
 :lang(ko) p, :lang(ko) li, :lang(ko) dd { word-break: keep-all; }
 /* hero window: the app's own question list, drawn by hand (layout demo pieces) */
@@ -137,7 +139,7 @@
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">본문으로 건너뛰기</a>
-    <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>어디서봐</a>
+    <a class="nav__logo" href="#top"><svg class="logo-lockup" viewBox="-181.007 -13.605 419.72 127.485" height="24" role="img" aria-label="단답"><path fill="#0054a6" d="M-68.669 -12.5C-60.914 -12.5 -54.627 -6.213 -54.627 1.542C-54.627 9.297 -60.914 15.584 -68.669 15.584L-152.923 15.584L-152.923 78.774L-117.817 78.774L-117.817 106.859L-173.986 106.859C-177.863 106.859 -181.007 103.715 -181.007 99.838L-181.007 -5.479C-181.007 -9.356 -177.863 -12.5 -173.986 -12.5Z"/><path fill="currentColor" d="M-58.138 92.817C-58.138 104.449 -67.569 113.88 -79.201 113.88C-90.833 113.88 -100.264 104.449 -100.264 92.817C-100.264 81.184 -90.833 71.753 -79.201 71.753C-67.569 71.753 -58.138 81.184 -58.138 92.817Z"/><path fill="currentColor" d="M157.912 70.856L202.318 70.856L202.318 60.152L222.276 60.152L222.276 111.809L138.16 111.809L138.16 60.152L157.912 60.152ZM65.262 12.224L27.693 12.224L27.693 41.817Q43.496 41.69 52.693 41.091Q64.365 40.331 75.069 38.052L77.21 53.867Q66.022 56.146 53.488 56.941Q40.953 57.735 18.715 57.735L7.873 57.735L7.873 -3.591L65.262 -3.591ZM182.566 9.669L145.688 9.669L145.688 35.88Q161.661 35.759 170.826 35.186Q182.428 34.461 193.064 32.182L195.204 47.928Q184.086 50.345 171.758 51.14Q159.431 51.934 136.71 51.934L125.867 51.934L125.867 -6.077L182.566 -6.077ZM104.282 78.177L84.323 78.177L84.323 -13.398L104.282 -13.398L104.282 20.097L120.856 20.097L120.856 36.395L104.282 36.395ZM108.425 111.257L21.133 111.257L21.133 68.163L41.091 68.163L41.091 95.304L108.425 95.304ZM222.276 54.42L202.318 54.42L202.318 -13.605L222.276 -13.605L222.276 13.122L238.713 13.122L238.713 29.42L222.276 29.42ZM202.318 96.064L202.318 86.326L157.912 86.326L157.912 96.064Z"/></svg></a>
     <nav class="nav__links" aria-label="주요 메뉴">
       <div class="nav__item">
         <a class="nav__link" href="#app">도우미 <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -180,14 +182,14 @@
   <section class="hero hero--collage" data-enter aria-labelledby="hero-h">
     <div class="wrap"><div class="hero-text grid hero__grid">
       <div class="hero__text span-5">
-        <h1 id="hero-h">단국대 학생을 위한 정보 위치 안내 AI 도우미</h1>
-        <p class="hero__lead">졸업요건이 포털에 있는지 웹정보에 있는지 물으면, 몇 번째 메뉴에서 찾는지 경로로 보여줘요. 공식 홈페이지에서 확인한 34개 경로가 들어 있어요.</p>
+        <h1 id="hero-h"><span class="hl">단</span>국대에 대한 모든 <span class="hl">답</span>은 여기서!</h1>
+        <p class="hero__lead">단답은 단국대 학생을 위한 정보 위치 안내 AI예요. 졸업요건이 포털에 있는지 웹정보에 있는지 물으면, 몇 번째 메뉴인지 경로로 보여줘요. 공식 홈페이지에서 확인한 34개 경로가 들어 있어요.</p>
         <div class="btn-row"><a class="btn btn--primary" href="app/index.html">질문하기<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#app">경로 카드 보기</a></div>
         <p class="hero__proof">2026년 12월 4일 단국대 공식 홈페이지 기준 · 한국어와 English</p>
       </div>
-      <div class="hero__art span-6 start-7" role="img" aria-label="어디서봐의 질문 목록과, 졸업요건 질문에 웹정보시스템부터 자가진단 시뮬레이션까지 4단계 경로를 안내한 카드">
+      <div class="hero__art span-6 start-7" role="img" aria-label="단답의 질문 목록과, 졸업요건 질문에 웹정보시스템부터 자가진단 시뮬레이션까지 4단계 경로를 안내한 카드">
         <div class="ly-piece ly-piece--main d-win" aria-hidden="true">
-          <div class="d-win__bar"><span class="d-win__dots"><i></i><i></i><i></i></span><span>어디서봐 · 받은 질문</span></div>
+          <div class="d-win__bar"><span class="d-win__dots"><i></i><i></i><i></i></span><span>단답 · 받은 질문</span></div>
           <div class="d-win__body">
             <div class="d-side">
               <span class="is-on"><i></i>AI 도우미</span><span><i></i>분야별 보기</span><span><i></i>못 찾은 질문</span>
@@ -223,7 +225,7 @@
         <h2 id="app-h" class="span-5">질문 하나에 경로 카드 하나</h2>
         <div class="span-6 start-7">
           <p>에브리타임에 올라온 질문을 그대로 물으면, 정거장처럼 이어진 메뉴 경로와 바로가기 링크, 담당 부서를 한 장에 보여줘요.</p>
-          <a class="link" href="app/index.html">어디서봐 열기</a>
+          <a class="link" href="app/index.html">단답 열기</a>
         </div>
       </div>
       <div class="ui app fill" role="img" aria-label="왼쪽에 학생들이 보낸 질문 목록, 오른쪽에 졸업요건 질문에 4단계 경로로 답한 대화" data-ui-pause-host>
@@ -231,7 +233,7 @@
           <div class="ui ui-panel ui-win" data-ui="window" data-open="새 질문" data-work="찾는 중" data-done="경로 안내">
             <div class="ui-win__bar">
               <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="ui-win__crumb">어디서봐 <i>/</i> <b>받은 질문</b></span>
+              <span class="ui-win__crumb">단답 <i>/</i> <b>받은 질문</b></span>
               <span class="ui-spacer"></span>
               <span class="ui-win__search" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg><span class="ui-win__ph">검색</span><span class="ui-kbd">/</span></span>
             </div>
@@ -263,7 +265,7 @@
         </div>
         <div class="app__pane app__pane--open" data-ui-loop>
           <div class="ui ui-panel ui-chat" data-ui="chat">
-            <div class="ui-head"><span class="ui-agent" aria-hidden="true"></span><div class="ui-title">어디서봐</div><span class="ui-chat__online">빠른 답변</span><span class="ui-spacer"></span></div>
+            <div class="ui-head"><span class="ui-agent" aria-hidden="true"></span><div class="ui-title">단답</div><span class="ui-chat__online">빠른 답변</span><span class="ui-spacer"></span></div>
             <div class="ui-chat__body">
               <div class="ui-chat__day">12월 4일</div>
               <div class="ui-msg ui-msg--me" data-chat-q><span class="ui-msg__text">졸업요건 어디서 봐요? 학과마다 다르다던데</span></div>
@@ -304,7 +306,7 @@
           <a class="link" href="app/index.html">직접 물어보기</a>
         </div>
         <div class="frame frame--split frame--lit span-6 start-7">
-          <div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "lanes", "alt": "학생의 질문이 어디서봐로 들어가 빠른 답변, AI 답변, 못 찾은 질문 모으기 세 갈래로 나뉘는 흐름", "input": {"label": "질문", "icon": "ui:message-circle", "sub": "한국어·영어"}, "core": {"label": "어디서봐", "icon": "ui:route"}, "lanes": [{"label": "빠른 답변", "icon": "ui:zap", "done": true, "sub": "34개 경로 검색"}, {"label": "AI 답변", "icon": "ui:bot", "done": true, "sub": "34개 안에서"}, {"label": "질문 모으기", "icon": "ui:inbox", "done": true, "sub": "익명"}]}</script></div>
+          <div class="dg" data-diagram data-dg-still><script type="application/json">{"layout": "lanes", "alt": "학생의 질문이 단답로 들어가 빠른 답변, AI 답변, 못 찾은 질문 모으기 세 갈래로 나뉘는 흐름", "input": {"label": "질문", "icon": "ui:message-circle", "sub": "한국어·영어"}, "core": {"label": "단답", "icon": "ui:route"}, "lanes": [{"label": "빠른 답변", "icon": "ui:zap", "done": true, "sub": "34개 경로 검색"}, {"label": "AI 답변", "icon": "ui:bot", "done": true, "sub": "34개 안에서"}, {"label": "질문 모으기", "icon": "ui:inbox", "done": true, "sub": "익명"}]}</script></div>
         </div>
       </div>
     </div>
@@ -370,11 +372,11 @@
         <div class="span-5 stack-4">
           <h2 id="faq-h">자주 묻는 질문</h2>
           <p>메뉴가 바뀌었거나 경로가 틀리면 앱의 '원하는 답이 아니에요'를 눌러 알려 주세요.</p>
-          <a class="link" href="app/index.html">어디서봐 열기</a>
+          <a class="link" href="app/index.html">단답 열기</a>
           <div class="panel frame--lit" style="margin-top: var(--s-6)">
             <div class="stage stage--fade-b"><div class="at-rise to-edge fit" style="--fit-max:420px;--ax:24px;--ay:24px;--ay-sm:16px">
               <div class="ui ui-panel ui-win" role="img" aria-label="확인 필요로 표시된 경로 8개: 유고결석, 다전공 신청, 졸업 사정 결과, 천안 셔틀, 기숙사 벌점, 학번별 교육과정, 분실물, 헬스장·강의실 대여">
-                <div class="ui-win__bar"><span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="ui-win__crumb">어디서봐 <i>/</i> <b>확인 필요 8</b></span></div>
+                <div class="ui-win__bar"><span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="ui-win__crumb">단답 <i>/</i> <b>확인 필요 8</b></span></div>
                 <ul class="ui-win__rows" aria-hidden="true">
                   <li class="ui-win__row"><span class="ui-avatar" data-tone="2">유</span><span class="ui-win__who">유고결석 기준</span><span class="ui-win__sub">교학행정팀</span></li>
                   <li class="ui-win__row"><span class="ui-avatar" data-tone="4">다</span><span class="ui-win__who">다전공 신청처</span><span class="ui-win__sub">해당 학과</span></li>
@@ -414,7 +416,7 @@
     <div class="closing__links">
       <div class="grid">
         <div class="span-4 stack-4">
-          <a class="nav__logo" href="#top"><span class="mark" data-mark="ring" aria-hidden="true"></span>어디서봐</a>
+          <a class="nav__logo" href="#top"><svg class="logo-lockup" viewBox="-181.007 -13.605 419.72 127.485" height="24" role="img" aria-label="단답"><path fill="#0054a6" d="M-68.669 -12.5C-60.914 -12.5 -54.627 -6.213 -54.627 1.542C-54.627 9.297 -60.914 15.584 -68.669 15.584L-152.923 15.584L-152.923 78.774L-117.817 78.774L-117.817 106.859L-173.986 106.859C-177.863 106.859 -181.007 103.715 -181.007 99.838L-181.007 -5.479C-181.007 -9.356 -177.863 -12.5 -173.986 -12.5Z"/><path fill="currentColor" d="M-58.138 92.817C-58.138 104.449 -67.569 113.88 -79.201 113.88C-90.833 113.88 -100.264 104.449 -100.264 92.817C-100.264 81.184 -90.833 71.753 -79.201 71.753C-67.569 71.753 -58.138 81.184 -58.138 92.817Z"/><path fill="currentColor" d="M157.912 70.856L202.318 70.856L202.318 60.152L222.276 60.152L222.276 111.809L138.16 111.809L138.16 60.152L157.912 60.152ZM65.262 12.224L27.693 12.224L27.693 41.817Q43.496 41.69 52.693 41.091Q64.365 40.331 75.069 38.052L77.21 53.867Q66.022 56.146 53.488 56.941Q40.953 57.735 18.715 57.735L7.873 57.735L7.873 -3.591L65.262 -3.591ZM182.566 9.669L145.688 9.669L145.688 35.88Q161.661 35.759 170.826 35.186Q182.428 34.461 193.064 32.182L195.204 47.928Q184.086 50.345 171.758 51.14Q159.431 51.934 136.71 51.934L125.867 51.934L125.867 -6.077L182.566 -6.077ZM104.282 78.177L84.323 78.177L84.323 -13.398L104.282 -13.398L104.282 20.097L120.856 20.097L120.856 36.395L104.282 36.395ZM108.425 111.257L21.133 111.257L21.133 68.163L41.091 68.163L41.091 95.304L108.425 95.304ZM222.276 54.42L202.318 54.42L202.318 -13.605L222.276 -13.605L222.276 13.122L238.713 13.122L238.713 29.42L222.276 29.42ZM202.318 96.064L202.318 86.326L157.912 86.326L157.912 96.064Z"/></svg></a>
           <p class="footer__lede">단국대 정보가 있는 메뉴를 경로로 안내해요</p>
         </div>
         <div class="span-2 footer__col"><h3>도우미</h3><ul><li><a href="#app">경로 카드</a></li><li><a href="#how">작동 방식</a></li></ul></div>
@@ -423,7 +425,7 @@
         <div class="span-2 footer__col"><h3>질문</h3><ul><li><a href="#faq">자주 묻는 질문</a></li></ul></div>
       </div>
       <div class="footer__legal">
-        <span>&copy; 2026 어디서봐 · 단국대학교 공식 서비스가 아닌 비공식 시연 서비스 · 학교 문의는 통합콜센터</span>
+        <span>&copy; 2026 단답 · 단국대학교 공식 서비스가 아닌 비공식 시연 서비스 · 학교 문의는 통합콜센터</span>
         <div class="socials"></div>
       </div>
     </div>

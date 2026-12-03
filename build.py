@@ -1,0 +1,21 @@
+"""앱·인트로 HTML을 다시 만든다.
+- app/index.html   ← src/app_template.html + src/kb.py (지식베이스)
+- intro/index.html ← src/intro_template.html + data/summary.json
+사용: python3 build.py
+"""
+import json, sys, pathlib
+ROOT = pathlib.Path(__file__).parent
+sys.path.insert(0, str(ROOT / "src"))
+from kb import KB  # noqa: E402
+
+def embed(obj):
+    return json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
+
+assert len({k["id"] for k in KB}) == len(KB), "지식베이스 id 중복"
+(ROOT / "data" / "kb.json").write_text(json.dumps(KB, ensure_ascii=False, indent=1), encoding="utf-8")
+app = (ROOT / "src" / "app_template.html").read_text(encoding="utf-8").replace("__KB__", embed(KB))
+(ROOT / "app" / "index.html").write_text(app, encoding="utf-8")
+summary = json.loads((ROOT / "data" / "summary.json").read_text(encoding="utf-8"))
+intro = (ROOT / "src" / "intro_template.html").read_text(encoding="utf-8").replace("__DATA__", embed(summary))
+(ROOT / "intro" / "index.html").write_text(intro, encoding="utf-8")
+print(f"app: {len(KB)}개 경로 · intro: 게시글 {summary['total']}건")

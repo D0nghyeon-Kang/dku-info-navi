@@ -9,6 +9,8 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), 'site');
 const PORT = Number(process.env.PORT || 8000);
+// HOST=0.0.0.0 이면 같은 와이파이의 휴대폰에서도 열려요. 집 와이파이에서만 쓰고, 끝나면 꺼 주세요.
+const HOST = process.env.HOST || '127.0.0.1';
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css',
   '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp',
   '.woff2': 'font/woff2', '.ico': 'image/x-icon', '.mp4': 'video/mp4' };
@@ -36,6 +38,11 @@ http.createServer(async (req, res) => {
     res.setHeader('content-type', TYPES[path.extname(p)] || 'application/octet-stream');
     res.end(data);
   } catch { res.statusCode = 404; res.end('not found'); }
-}).listen(PORT, '127.0.0.1', () => {
+}).listen(PORT, HOST, async () => {
   console.log(`단답 개발 서버: http://localhost:${PORT}  (AI ${process.env.GEMINI_API_KEY ? '켜짐' : '꺼짐: GEMINI_API_KEY 없음'})`);
+  if (HOST === '0.0.0.0') {
+    const { networkInterfaces } = await import('node:os');
+    for (const list of Object.values(networkInterfaces())) for (const n of list || [])
+      if (n.family === 'IPv4' && !n.internal) console.log(`휴대폰에서 열기: http://${n.address}:${PORT}`);
+  }
 });

@@ -117,3 +117,7 @@ set "GEMINI_API_KEY=발급받은키" && node dev.mjs # Windows 명령 프롬프�
 - 단국대학교 공식 홈페이지 학사지원·대학생활 메뉴 (docs/sources.md)
 - 에브리타임 단국대 게시판 검색 결과 (2026-12-04 수집, 수작업 분류)
 - 폰트: Pretendard (SIL OFL 1.1)
+
+## 만든 사람
+
+[D0nghyeon-Kang](https://github.com/D0nghyeon-Kang) · 2026 CTL Membership 역량 공모전 「AI로 바꾸는 단국 라이프」 출품작

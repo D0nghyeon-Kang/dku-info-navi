@@ -54,6 +54,10 @@
  .hl { color: var(--p-accent); }
 .logo-lockup { display: block; width: auto; }
 .ground-inverse .hl { color: #8fbcf0; }
+.footer__credit { display: grid; gap: 6px; line-height: 1.5; }
+.footer__credit strong { color: var(--ink); font-weight: 600; }
+.footer__legal .footer__credit a:not(.btn) { display: inline; min-height: 0; min-width: 0; padding: 0; background: none; text-decoration: underline; text-underline-offset: 3px; }
+.footer__legal .socials a { justify-content: center; }
 .en-tag { font: 600 clamp(1.25rem, 2vw, 1.5rem)/1.3 var(--font-display); letter-spacing: -0.02em; }
 :lang(ko) h1, :lang(ko) h2, :lang(ko) h3 { word-break: keep-all; }
 :lang(ko) p, :lang(ko) li, :lang(ko) dd { word-break: keep-all; }
@@ -428,8 +432,12 @@
         <div class="span-2 footer__col"><h3>질문</h3><ul><li><a href="#faq">자주 묻는 질문</a></li></ul></div>
       </div>
       <div class="footer__legal">
-        <span>&copy; 2026 단답 · 단국대학교 공식 서비스가 아닌 비공식 시연 서비스</span>
-        <div class="socials"></div>
+        <div class="footer__credit">
+          <p><strong>만든 사람 <a href="https://github.com/D0nghyeon-Kang" target="_blank" rel="noopener">D0nghyeon-Kang</a></strong> · 2026 CTL Membership 역량 공모전 「AI로 바꾸는 단국 라이프」 출품작</p>
+          <p>단국대학교 공식 서비스가 아닌 개인 시연 서비스예요. 메뉴 경로는 2026년 12월 4일 단국대 홈페이지 기준이에요.</p>
+          <p lang="en">&copy; 2026 DANDAP BY D0NGHYEON-KANG. ALL RIGHTS RESERVED.</p>
+        </div>
+        <div class="socials"><a href="https://github.com/D0nghyeon-Kang" target="_blank" rel="noopener" aria-label="GitHub: D0nghyeon-Kang"><span class="icon-mono" style="-webkit-mask-image:url(assets/icons/github.svg);mask-image:url(assets/icons/github.svg)" aria-hidden="true"></span></a></div>
       </div>
     </div>
   </div>

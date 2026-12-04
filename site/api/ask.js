@@ -93,6 +93,15 @@ export default async function handler(req, res) {
 
   let body = req.body;
   if (typeof body === 'string') { try { body = JSON.parse(body); } catch { body = {}; } }
+  // 익명 "막혔어요" 기록: 경로 id·단계 번호·이유만 (질문 글이나 학번은 받지 않음). Vercel 로그에서 STUCK 으로 검색
+  if (body && body.stuck) {
+    const r = String(body.stuck.r || ''), st = Number(body.stuck.s), w = String(body.stuck.w || '');
+    if (IDS.has(r) && Number.isInteger(st) && st >= 0 && st < 8 && ['login', 'menu', 'rule'].includes(w)) {
+      console.log(`STUCK ${JSON.stringify({ r, s: st, w })}`);
+      return res.status(204).end();
+    }
+    return res.status(400).json({ error: 'bad-stuck' });
+  }
   const q = String(body?.q || '').trim().slice(0, MAX_Q);
   const lang = body?.lang === 'en' ? 'en' : 'ko';
   if (!q) return res.status(400).json({ error: 'empty' });

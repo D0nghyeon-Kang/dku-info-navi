@@ -60,4 +60,12 @@ assert.equal(ground('토익 성적은 3월 5일까지 내세요', ['toeic']), ''
 assert.equal(ground('3단계면 돼요. 3일 안에 내세요', ['grad-sim']), '', '단계 예외는 그 숫자 자리에만');
 assert.equal(ground('https://evil.example 02-1234-5678 로 문의', []), '', '경로가 없을 때도 지어낸 연락처는 버림');
 assert.equal(ground('통합콜센터 1899-3700에 물어보세요', []), '통합콜센터 1899-3700에 물어보세요');
+// 막혔어요 기록: 허용된 값만, 응답은 204
+function call204(body, ip) { return new Promise(resolve => { const res = { headers: {}, setHeader() {}, status(c) { this.code = c; return this; }, json(o) { resolve({ code: this.code, body: o }); return this; }, end() { resolve({ code: this.code }); } }; handler({ method: 'POST', body, headers: { 'x-forwarded-for': ip } }, res); }); }
+const logs = []; const ol = console.log; console.log = (...a) => logs.push(a.join(' '));
+r = await call204({ stuck: { r: 'grad-sim', s: 2, w: 'menu' } }, '7.7.7.7');
+console.log = ol;
+assert.equal(r.code, 204); assert.ok(logs.some(l => l.startsWith('STUCK {"r":"grad-sim","s":2,"w":"menu"}')));
+r = await call204({ stuck: { r: 'grad-sim', s: 2, w: '<script>' } }, '7.7.7.8');
+assert.equal(r.code, 400, '모르는 이유 값은 거부');
 console.log('api 테스트 통과');

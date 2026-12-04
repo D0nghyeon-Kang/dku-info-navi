@@ -7,14 +7,16 @@
 import json, sys, pathlib
 ROOT = pathlib.Path(__file__).parent
 sys.path.insert(0, str(ROOT / "src"))
-from kb import KB  # noqa: E402
+from kb import KB, GUIDE, FIRST  # noqa: E402
 
 def embed(obj):
     return json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
 
 assert len({k["id"] for k in KB}) == len(KB), "지식베이스 id 중복"
+_ids = {k["id"] for k in KB}
+assert all(r in _ids for g in GUIDE for r in g["routes"]) and all(r in _ids for r in FIRST), "가이드에 없는 경로 id"
 (ROOT / "data" / "kb.json").write_text(json.dumps(KB, ensure_ascii=False, indent=1), encoding="utf-8")
-app = (ROOT / "src" / "app_template.html").read_text(encoding="utf-8").replace("__KB__", embed(KB))
+app = (ROOT / "src" / "app_template.html").read_text(encoding="utf-8").replace("__KB__", embed(KB)).replace("__GUIDE__", embed(GUIDE)).replace("__FIRST__", embed(FIRST))
 (ROOT / "app" / "index.html").write_text(app, encoding="utf-8")
 (ROOT / "site" / "app" / "index.html").write_text(app, encoding="utf-8")
 (ROOT / "site" / "app" / "danwoong.png").write_bytes((ROOT / "app" / "danwoong.png").read_bytes())

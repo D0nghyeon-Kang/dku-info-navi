@@ -347,3 +347,36 @@ for _k in KB:
     if _k["id"] in ACT:
         a = ACT[_k["id"]]
         _k["act"] = {"ko": a[0], "en": a[1], "u": W + a[2]}
+
+# ── 신입생 가이드: 단국대 사이트별 용도 (kb 안의 경로·설명에 근거한 내용만) ─────────
+GUIDE = [
+ dict(id="home", name=S("단국대 홈페이지", "DKU website"), url="https://www.dankook.ac.kr/web/kor",
+      what=S("학사일정, 수강신청·장학·증명서 안내처럼 모두에게 같은 안내와 공지가 있어요.", "Shared guides and notices: calendar, registration, scholarships, certificates."),
+      routes=["calendar", "register", "scholarship", "certificate"]),
+ dict(id="portal", name=S("포털 통합로그인", "Portal (single sign-on)"), url="https://portal.dankook.ac.kr/",
+      what=S("여러 학교 사이트로 들어가는 로그인 입구예요. 학교 메일 비밀번호가 포털과 같아요.", "The login gateway to school sites. Your school email uses the same password."),
+      routes=["email", "prof"]),
+ dict(id="webinfo", name=S("웹정보시스템", "Web Info System"), url="https://webinfo.dankook.ac.kr/main.do",
+      what=S("내 학적·수강신청·성적·졸업 자가진단처럼 나만의 기록을 보고 신청하는 곳이에요. 로그인이 필요해요.", "Your own records and applications: registration, grades, graduation check. Login required."),
+      routes=["grad-sim", "drop-add", "leave", "grad-eng"]),
+ dict(id="ecampus", name=S("e-Campus (이러닝)", "e-Campus"), url="https://nlms.dankook.ac.kr/",
+      what=S("과목별 공지·과제·시험·출석이 올라와요. 학번 8자리 + 웹정보 비밀번호로 로그인해요.", "Course notices, assignments, exams and attendance. Log in with your 8-digit ID and Web Info password."),
+      routes=["ecampus", "prof"]),
+ dict(id="hero", name=S("영웅스토리", "Hero Story"), url="https://youngwoong.dankook.ac.kr/",
+      what=S("비교과 프로그램을 신청하는 곳이에요. 참여하면 DKU 마일리지가 쌓여요.", "Sign up for extracurricular programs and earn DKU mileage."),
+      routes=["extracurricular"]),
+ dict(id="job", name=S("대학일자리+센터", "Career Center"), url="https://job.dankook.ac.kr/",
+      what=S("취업상담과 채용박람회 안내가 있어요.", "Career counseling and job fairs."),
+      routes=["career"]),
+ dict(id="lib", name=S("도서관", "Library"), url="https://lib.dankook.ac.kr/",
+      what=S("논문 DB와 열람실 좌석이 여기 있어요. 천안은 율곡기념도서관이에요.", "Journal databases and reading-room seats. Cheonan has its own library site."),
+      routes=["library"]),
+ dict(id="dorm", name=S("생활관", "Dormitory"), url="https://domi.dankook.ac.kr/?intro=1",
+      what=S("기숙사 공지가 올라와요.", "Dormitory notices."),
+      routes=["dorm"]),
+ dict(id="mail", name=S("학교 메일", "School email"), url="https://cms.dankook.ac.kr/web/gmail",
+      what=S("Google Workspace(@dankook.ac.kr) 메일이에요.", "Google Workspace (@dankook.ac.kr) mail."),
+      routes=["email"]),
+]
+# 처음 한 번 열어 보면 좋은 곳 (추천 순서일 뿐, 학교가 정한 순서 아님)
+FIRST = ["email", "ecampus", "timetable", "calendar", "shuttle-j", "cafeteria", "library"]

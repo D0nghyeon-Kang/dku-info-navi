@@ -107,10 +107,14 @@ export default async function handler(req, res) {
   const lang = body?.lang === 'en' ? 'en' : 'ko';
   if (!q) return res.status(400).json({ error: 'empty' });
 
-  try {
-    const out = parse(await callGemini(prompt(q, lang)));
-    return res.status(200).json(out);
-  } catch (e) {
-    return res.status(502).json({ error: 'ai-failed' });
+  // Gemini가 가끔 빈 답이나 깨진 JSON을 주면 한 번 더 시도 (질문 내용은 로그에 남기지 않음)
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const out = parse(await callGemini(prompt(q, lang)));
+      return res.status(200).json(out);
+    } catch (e) {
+      console.log(`AI_FAIL attempt=${attempt} ${String(e && e.message || e).slice(0, 80)}`);
+    }
   }
+  return res.status(502).json({ error: 'ai-failed' });
 }

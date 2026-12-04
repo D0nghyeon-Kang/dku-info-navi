@@ -136,7 +136,9 @@ nav.tabs svg,nav.top svg{flex:none}
 .star:focus-visible{outline:2px solid var(--b500)}
 .rows li.rw{display:flex;align-items:center}
 .rows li.rw>button:first-child{flex:1}
-.rows li.rw .star{margin:0 .25rem;font-size:1.25rem;padding:.5rem}
+.rows li.rw .star{flex:none;width:auto;min-height:0;display:inline-flex;justify-content:center;background:none;border:0;margin:0 .25rem;font-size:1.25rem;padding:.5rem;color:var(--mute)}
+.rows li.rw .star[aria-pressed=true]{color:#e8a300}
+.rows li.rw>button:first-child{min-width:0}
 .gh{font-size:1.0625rem;margin:1.5rem 0 .25rem}
 .inst{border-radius:.875rem;padding:.875rem 1rem;margin:0 0 .75rem;background:color-mix(in srgb,var(--b500) 8%,var(--card));border:1px solid color-mix(in srgb,var(--b500) 25%,transparent)}
 .inst b{font-size:.9375rem}
@@ -313,7 +315,7 @@ function renderFavs(){const t=T[L],f=favs().map(byId);
   $('favs').innerHTML=head+`<p class="empty">${t.favEmpty}</p><div class="chips">${sug.map(k=>`<button class="chip" data-fav="${k.id}" aria-pressed="false">☆ ${esc(k.t[L])}</button>`).join('')}</div>`}
  else $('favs').innerHTML=head+`<ul class="fgrid">${f.map(k=>{const u=favTarget(k);return `<li><a class="tile" href="${esc(u)}" target="_blank" rel="noopener">${esc(k.t[L])}<small>${/webinfo/.test(u)?'🔒 '+t.favLock+' · ':''}${esc(new URL(u).hostname.replace(/^www\./,''))} ↗</small></a><div class="tl"><button data-fopen="${k.id}">${t.favRoute}</button><button data-fav="${k.id}" aria-label="${esc(t.favDel+': '+k.t[L])}">${t.favDel}</button></div></li>`}).join('')}</ul>`;
  bindFav($('favs'));$('favs').querySelectorAll('[data-fopen]').forEach(b=>b.onclick=()=>{const k=byId(b.dataset.fopen);push({q:k.t[L],kind:'route',ids:[k.id]})})}
-function bindFav(root){root.querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{const id=b.dataset.fav,on=!favs().includes(id);if(!setFav(id,on))return;toast(on?'★ '+T[L].favT:T[L].favDel);refreshFav(id)})}
+function bindFav(root){root.querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{const id=b.dataset.fav,on=!favs().includes(id);if(!setFav(id,on))return;toast(on?T[L].favOn:T[L].favOff);refreshFav(id)})}
 function refreshFav(id){renderFavs();render(false);browse();renderGuide();const el=document.querySelector(`#thread [data-fav="${id}"],#rows [data-fav="${id}"]`);if(el&&document.activeElement===document.body)el.focus()}
 function renderGuide(){const t=T[L];
  $('sys').innerHTML=GUIDE.map(g=>`<li><h3>${esc(g.name[L])}<a href="${esc(g.url)}" target="_blank" rel="noopener">${t.open} ↗</a></h3><p>${esc(g.what[L])}</p><div class="chips">${g.routes.map(byId).map(k=>`<button class="chip" data-gask="${k.id}">${esc(k.t[L])}</button>`).join('')}</div></li>`).join('');

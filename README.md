@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=aABikeFfVnI"><img src="https://img.shields.io/badge/시연_영상-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="시연 영상"></a>
-  <a href="brand/brand-guidelines.pdf"><img src="https://img.shields.io/badge/브랜드_가이드-PDF-191F28?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="브랜드 가이드"></a>
 </p>
 
 <p align="center">
@@ -189,7 +188,7 @@ flowchart LR
 
 - 이전 프로젝트 올팍메이트의 디자인 시스템(회색 바탕 위 흰 카드, Pretendard, 강조색 하나, 해요체, 출처 상태 점)을 이어받고 강조색만 단국 블루(#0054a6)로 바꿨어요.
 - 소개 사이트는 `design-taste-frontend` 스킬 절차로 만들고 1440 · 1024 · 768 · 390 레이아웃 검사를 통과했어요. Pretendard를 페이지 글자만 서브셋해 폰트를 2MB → 약 50KB로 줄였어요.
-- 로고는 `brand-identity` 스킬로 세 방향을 만들어 고른 **경로 ㄷ**이에요. '단'과 '답'의 공통 초성 ㄷ을 두 번 꺾이는 길로 그리고, 끝에 답(점)을 찍었어요. 가이드는 [`brand/brand-guidelines.pdf`](brand/brand-guidelines.pdf).
+- 로고는 `brand-identity` 스킬로 세 방향을 만들어 고른 **경로 ㄷ**이에요. '단'과 '답'의 공통 초성 ㄷ을 두 번 꺾이는 길로 그리고, 끝에 답(점)을 찍었어요.
 
 </details>
 
@@ -264,7 +263,7 @@ data/
   summary.json        분류별·주별 집계
   kb.json             지식베이스 JSON
   cards/              게시글 재구성 카드 PNG 112장 (투명 배경, PPT·영상용)
-brand/                로고(SVG·PNG, 앱 아이콘, 파비콘)와 브랜드 가이드 PDF
+brand/                로고(SVG·PNG, 앱 아이콘, 파비콘)
 docs/                 README 이미지, 시연 영상(assets/demo.mp4), 지식베이스 근거 페이지 목록(sources.md)
 tools/video/          시연 영상 제작 스크립트 (앱 촬영 · 장면 렌더 · 배경음)
 tests/                검색 정확도 · AI 함수 테스트

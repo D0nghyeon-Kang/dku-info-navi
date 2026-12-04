@@ -22,6 +22,10 @@
   만든 사람 <a href="https://github.com/D0nghyeon-Kang"><b>D0nghyeon-Kang</b></a> · 2026.12
 </p>
 
+<p align="center">
+  🔗 <a href="https://askdan-dku.vercel.app"><b>askdan-dku.vercel.app</b></a> · 바로 질문하기 <a href="https://askdan-dku.vercel.app/app/">/app</a>
+</p>
+
 <br>
 
 > **단답**(영어 이름 **Ask Dan**)은 "졸업요건 어디서 봐요?"처럼 단국대 정보가 **어디 있는지** 물으면,
@@ -237,7 +241,7 @@ set "GEMINI_API_KEY=발급받은키" && node dev.mjs             # Windows 명�
 set HOST=0.0.0.0                                            # (선택) 같은 와이파이 휴대폰에서 확인
 ```
 
-**배포 (Vercel)** — 저장소를 가져와 **Root Directory**를 `site`로, **Environment Variables**에 `GEMINI_API_KEY`를 넣고 Deploy. 배포 주소의 `/api/ask`에서 `{"ai":true}`가 보이면 AI가 켜진 거예요. 모델은 기본 `gemini-3.5-flash-lite`, `GEMINI_MODEL`로 바꿀 수 있어요.
+**배포 (Vercel)** — 저장소를 가져와 **Root Directory**를 `site`로, **Environment Variables**에 `GEMINI_API_KEY`를 넣고 Deploy. 지금 배포 주소는 https://askdan-dku.vercel.app 이고, main에 push하면 자동으로 다시 배포돼요. 배포 주소의 `/api/ask`에서 `{"ai":true}`가 보이면 AI가 켜진 거예요. 모델은 기본 `gemini-3.5-flash-lite`, `GEMINI_MODEL`로 바꿀 수 있어요.
 
 <details>
 <summary><b>📁 폴더 구조</b></summary>

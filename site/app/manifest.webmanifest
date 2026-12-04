@@ -1,0 +1,16 @@
+{
+  "name": "단답 · 단국대 포털 길잡이",
+  "short_name": "단답",
+  "description": "편하게 물으면 단국대 사이트의 몇 번째 메뉴인지 경로로 알려 주고, 그 화면으로 바로 데려가요.",
+  "lang": "ko",
+  "start_url": "/app/?source=pwa",
+  "scope": "/app/",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0054a6",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

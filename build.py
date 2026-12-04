@@ -19,7 +19,9 @@ assert all(r in _ids for g in GUIDE for r in g["routes"]) and all(r in _ids for 
 app = (ROOT / "src" / "app_template.html").read_text(encoding="utf-8").replace("__KB__", embed(KB)).replace("__GUIDE__", embed(GUIDE)).replace("__FIRST__", embed(FIRST))
 (ROOT / "app" / "index.html").write_text(app, encoding="utf-8")
 (ROOT / "site" / "app" / "index.html").write_text(app, encoding="utf-8")
-(ROOT / "site" / "app" / "danwoong.png").write_bytes((ROOT / "app" / "danwoong.png").read_bytes())
+for _f in ["danwoong.png", "manifest.webmanifest", "sw.js", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/apple-touch-icon.png"]:
+    (ROOT / "site" / "app" / _f).parent.mkdir(parents=True, exist_ok=True)
+    (ROOT / "site" / "app" / _f).write_bytes((ROOT / "app" / _f).read_bytes())
 (ROOT / "site" / "api" / "_kb.js").write_text(
     "// build.py 가 만든 파일이에요. 직접 고치지 말고 src/kb.py 를 고친 뒤 build.py 를 실행하세요.\nexport const KB = "
     + json.dumps([{k: e[k] for k in ("id", "t", "kw", "ok", "path", "note", "contact", "url", "src")} for e in KB], ensure_ascii=False) + ";\n", encoding="utf-8")

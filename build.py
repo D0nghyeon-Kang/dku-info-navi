@@ -20,7 +20,7 @@ app = (ROOT / "src" / "app_template.html").read_text(encoding="utf-8").replace("
 (ROOT / "site" / "app" / "danwoong.png").write_bytes((ROOT / "app" / "danwoong.png").read_bytes())
 (ROOT / "site" / "api" / "_kb.js").write_text(
     "// build.py 가 만든 파일이에요. 직접 고치지 말고 src/kb.py 를 고친 뒤 build.py 를 실행하세요.\nexport const KB = "
-    + json.dumps([{k: e[k] for k in ("id", "t", "kw")} for e in KB], ensure_ascii=False) + ";\n", encoding="utf-8")
+    + json.dumps([{k: e[k] for k in ("id", "t", "kw", "ok", "path", "note", "contact", "url", "src")} for e in KB], ensure_ascii=False) + ";\n", encoding="utf-8")
 summary = json.loads((ROOT / "data" / "summary.json").read_text(encoding="utf-8"))
 intro = (ROOT / "src" / "intro_template.html").read_text(encoding="utf-8").replace("__DATA__", embed(summary))
 (ROOT / "intro" / "index.html").write_text(intro, encoding="utf-8")

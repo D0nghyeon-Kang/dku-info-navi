@@ -41,19 +41,23 @@
   "path": [
    {
     "ko": "웹정보시스템",
-    "en": "Web Info System"
+    "en": "Web Info System",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
     "ko": "학사정보",
-    "en": "Academic Info"
+    "en": "Academic Info",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
     "ko": "졸업관리",
-    "en": "Graduation"
+    "en": "Graduation",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
     "ko": "자가진단 시뮬레이션",
-    "en": "Self-check Simulation"
+    "en": "Self-check Simulation",
+    "u": "https://webinfo.dankook.ac.kr/tiac/univ/grad/gasm/views/findGrdtObjrDscGeneration.do"
    }
   ],
   "url": "https://webinfo.dankook.ac.kr/main.do",
@@ -114,23 +118,28 @@
   "path": [
    {
     "ko": "웹정보시스템",
-    "en": "Web Info System"
+    "en": "Web Info System",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
     "ko": "학사정보",
-    "en": "Academic Info"
+    "en": "Academic Info",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
     "ko": "성적관리",
-    "en": "Grades"
+    "en": "Grades",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
     "ko": "공인외국어 입력 및 조회",
-    "en": "Enter Language Score"
+    "en": "Enter Language Score",
+    "u": "https://webinfo.dankook.ac.kr/tiac/univ/cret/auem/views/findOaengAplForm.do"
    },
    {
     "ko": "신규 → 성적표 첨부 → 저장",
-    "en": "New → attach report → Save"
+    "en": "New → attach report → Save",
+    "u": "https://webinfo.dankook.ac.kr/tiac/univ/cret/auem/views/findOaengAplForm.do"
    }
   ],
   "url": "https://webinfo.dankook.ac.kr/main.do",
@@ -175,19 +184,23 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "학사지원",
-    "en": "Academic Support"
+    "en": "Academic Support",
+    "u": "https://www.dankook.ac.kr/web/kor/%ED%95%99%EC%82%AC%EC%A7%80%EC%9B%90"
    },
    {
     "ko": "학적·성적·졸업",
-    "en": "Records·Grades·Graduation"
+    "en": "Records·Grades·Graduation",
+    "u": "https://www.dankook.ac.kr/web/kor/%ED%95%99%EC%A0%81%E3%86%8D%EC%84%B1%EC%A0%81%E3%86%8D%EC%A1%B8%EC%97%85"
    },
    {
     "ko": "조기졸업/졸업논문/졸업",
-    "en": "Graduation"
+    "en": "Graduation",
+    "u": "https://www.dankook.ac.kr/web/kor/thesis"
    }
   ],
   "url": "https://www.dankook.ac.kr/web/kor/thesis",
@@ -199,6 +212,11 @@
   "contact": {
    "ko": "소속 대학 교학행정팀 · 1899-3700",
    "en": "Your college office · 1899-3700"
+  },
+  "act": {
+   "ko": "사회봉사 입력 및 조회",
+   "en": "Community service record",
+   "u": "https://webinfo.dankook.ac.kr/tiac/univ/cret/rgcm/views/findSvcAplForm.do"
   }
  },
  {
@@ -230,19 +248,23 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "학사지원",
-    "en": "Academic Support"
+    "en": "Academic Support",
+    "u": "https://www.dankook.ac.kr/web/kor/%ED%95%99%EC%82%AC%EC%A7%80%EC%9B%90"
    },
    {
     "ko": "학적·성적·졸업",
-    "en": "Records·Grades·Graduation"
+    "en": "Records·Grades·Graduation",
+    "u": "https://www.dankook.ac.kr/web/kor/%ED%95%99%EC%A0%81%E3%86%8D%EC%84%B1%EC%A0%81%E3%86%8D%EC%A1%B8%EC%97%85"
    },
    {
     "ko": "조기졸업/졸업논문/졸업",
-    "en": "Graduation"
+    "en": "Graduation",
+    "u": "https://www.dankook.ac.kr/web/kor/thesis"
    }
   ],
   "url": "https://www.dankook.ac.kr/web/kor/thesis",
@@ -289,19 +311,23 @@
   "path": [
    {
     "ko": "웹정보시스템",
-    "en": "Web Info System"
+    "en": "Web Info System",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
     "ko": "학사정보",
-    "en": "Academic Info"
+    "en": "Academic Info",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
     "ko": "졸업관리",
-    "en": "Graduation"
+    "en": "Graduation",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
     "ko": "자가진단 시뮬레이션에서 졸업요건 먼저 점검",
-    "en": "Pre-check in Self-check Simulation"
+    "en": "Pre-check in Self-check Simulation",
+    "u": "https://webinfo.dankook.ac.kr/tiac/univ/grad/gasm/views/findGrdtObjrDscGeneration.do"
    }
   ],
   "url": "https://webinfo.dankook.ac.kr/main.do",
@@ -348,19 +374,23 @@
   "path": [
    {
     "ko": "웹정보시스템",
-    "en": "Web Info System"
+    "en": "Web Info System",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
     "ko": "학사정보",
-    "en": "Academic Info"
+    "en": "Academic Info",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
     "ko": "졸업관리",
-    "en": "Graduation"
+    "en": "Graduation",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
     "ko": "자가진단 시뮬레이션 → 이수과정 시뮬레이션",
-    "en": "Self-check → Course simulation"
+    "en": "Self-check → Course simulation",
+    "u": "https://webinfo.dankook.ac.kr/tiac/univ/grad/gasm/views/findGrdtObjrDscGeneration.do"
    }
   ],
   "url": "https://webinfo.dankook.ac.kr/main.do",
@@ -403,15 +433,18 @@
   "path": [
    {
     "ko": "웹정보시스템",
-    "en": "Web Info System"
+    "en": "Web Info System",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
     "ko": "수강계획도우미에 담기",
-    "en": "Save in Course Planner"
+    "en": "Save in Course Planner",
+    "u": "https://webinfo.dankook.ac.kr/tiac/univ/lssn/tcam/views/findTkcrsPlHlper.do"
    },
    {
     "ko": "신청일에 수강신청 시스템 로그인",
-    "en": "Log in on registration day"
+    "en": "Log in on registration day",
+    "u": "https://webinfo.dankook.ac.kr/tiac/univ/lssn/tcam/views/findTkcrsAplMv.do"
    },
    {
     "ko": "담은 과목 더블클릭",
@@ -427,6 +460,11 @@
   "contact": {
    "ko": "통합콜센터 1899-3700",
    "en": "Call center 1899-3700"
+  },
+  "act": {
+   "ko": "수강신청",
+   "en": "Course registration",
+   "u": "https://webinfo.dankook.ac.kr/tiac/univ/lssn/tcam/views/findTkcrsAplMv.do"
   }
  },
  {
@@ -464,19 +502,23 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "학사지원",
-    "en": "Academic Support"
+    "en": "Academic Support",
+    "u": "https://www.dankook.ac.kr/web/kor/%ED%95%99%EC%82%AC%EC%A7%80%EC%9B%90"
    },
    {
     "ko": "수업·전공",
-    "en": "Classes·Majors"
+    "en": "Classes·Majors",
+    "u": "https://www.dankook.ac.kr/web/kor/%EC%88%98%EC%97%85"
    },
    {
     "ko": "수강신청",
-    "en": "Registration"
+    "en": "Registration",
+    "u": "https://www.dankook.ac.kr/web/kor/-452"
    }
   ],
   "url": "https://www.dankook.ac.kr/web/kor/-452",
@@ -520,19 +562,23 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "학사지원",
-    "en": "Academic Support"
+    "en": "Academic Support",
+    "u": "https://www.dankook.ac.kr/web/kor/%ED%95%99%EC%82%AC%EC%A7%80%EC%9B%90"
    },
    {
     "ko": "수업·전공",
-    "en": "Classes·Majors"
+    "en": "Classes·Majors",
+    "u": "https://www.dankook.ac.kr/web/kor/%EC%88%98%EC%97%85"
    },
    {
     "ko": "수강신청",
-    "en": "Registration"
+    "en": "Registration",
+    "u": "https://www.dankook.ac.kr/web/kor/-452"
    }
   ],
   "url": "https://www.dankook.ac.kr/web/kor/-452",
@@ -544,6 +590,11 @@
   "contact": {
    "ko": "담당 교수 · 1899-3700",
    "en": "Instructor · 1899-3700"
+  },
+  "act": {
+   "ko": "수강철회 신청",
+   "en": "Course withdrawal",
+   "u": "https://webinfo.dankook.ac.kr/tiac/univ/lssn/tcam/views/findTkcrsWd.do"
   }
  },
  {
@@ -581,19 +632,23 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "학사지원",
-    "en": "Academic Support"
+    "en": "Academic Support",
+    "u": "https://www.dankook.ac.kr/web/kor/%ED%95%99%EC%82%AC%EC%A7%80%EC%9B%90"
    },
    {
     "ko": "수업·전공",
-    "en": "Classes·Majors"
+    "en": "Classes·Majors",
+    "u": "https://www.dankook.ac.kr/web/kor/%EC%88%98%EC%97%85"
    },
    {
     "ko": "강의시간표(죽전/천안)",
-    "en": "Timetable (Jukjeon/Cheonan)"
+    "en": "Timetable (Jukjeon/Cheonan)",
+    "u": "https://webinfo.dankook.ac.kr/tiac/univ/lssn/lpci/views/lssnPopup/tmtbl.do"
    }
   ],
   "url": "https://webinfo.dankook.ac.kr/tiac/univ/lssn/lpci/views/lssnPopup/tmtbl.do",
@@ -605,6 +660,11 @@
   "contact": {
    "ko": "통합콜센터 1899-3700",
    "en": "Call center 1899-3700"
+  },
+  "act": {
+   "ko": "수강시간표",
+   "en": "My class timetable",
+   "u": "https://webinfo.dankook.ac.kr/tiac/univ/lssn/ttmg/views/findTkcrsTmtblList.do"
   }
  },
  {
@@ -639,23 +699,28 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "학사지원",
-    "en": "Academic Support"
+    "en": "Academic Support",
+    "u": "https://www.dankook.ac.kr/web/kor/%ED%95%99%EC%82%AC%EC%A7%80%EC%9B%90"
    },
    {
     "ko": "수업·전공",
-    "en": "Classes·Majors"
+    "en": "Classes·Majors",
+    "u": "https://www.dankook.ac.kr/web/kor/%EC%88%98%EC%97%85"
    },
    {
     "ko": "강의시간표(죽전/천안)",
-    "en": "Timetable"
+    "en": "Timetable",
+    "u": "https://webinfo.dankook.ac.kr/tiac/univ/lssn/lpci/views/lssnPopup/tmtbl.do"
    },
    {
     "ko": "'2026 동계계절학기' 선택",
-    "en": "Select '2026 Winter Session'"
+    "en": "Select '2026 Winter Session'",
+    "u": "https://webinfo.dankook.ac.kr/tiac/univ/lssn/lpci/views/lssnPopup/tmtbl.do"
    }
   ],
   "url": "https://www.dankook.ac.kr/web/kor/-455",
@@ -667,6 +732,11 @@
   "contact": {
    "ko": "통합콜센터 1899-3700",
    "en": "Call center 1899-3700"
+  },
+  "act": {
+   "ko": "계절학기 수강확인",
+   "en": "Seasonal course confirmation",
+   "u": "https://webinfo.dankook.ac.kr/tiac/univ/lssn/sstm/views/findSznSemTkcrsCfm.do"
   }
  },
  {
@@ -698,19 +768,23 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "학사지원",
-    "en": "Academic Support"
+    "en": "Academic Support",
+    "u": "https://www.dankook.ac.kr/web/kor/%ED%95%99%EC%82%AC%EC%A7%80%EC%9B%90"
    },
    {
     "ko": "수업·전공",
-    "en": "Classes·Majors"
+    "en": "Classes·Majors",
+    "u": "https://www.dankook.ac.kr/web/kor/%EC%88%98%EC%97%85"
    },
    {
     "ko": "다전공",
-    "en": "Multiple Majors"
+    "en": "Multiple Majors",
+    "u": "https://www.dankook.ac.kr/web/kor/-457"
    }
   ],
   "url": "https://www.dankook.ac.kr/web/kor/-457",
@@ -722,6 +796,11 @@
   "contact": {
    "ko": "해당 전공 학과장 · 1899-3700",
    "en": "Department chair · 1899-3700"
+  },
+  "act": {
+   "ko": "전공신청",
+   "en": "Major application",
+   "u": "https://webinfo.dankook.ac.kr/tiac/univ/srec/mamg/views/findSregMjDscMamgList.do"
   }
  },
  {
@@ -757,11 +836,13 @@
   "path": [
    {
     "ko": "웹정보시스템",
-    "en": "Web Info System"
+    "en": "Web Info System",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
     "ko": "휴학/복학 신청",
-    "en": "Leave/Return request"
+    "en": "Leave/Return request",
+    "u": "https://webinfo.dankook.ac.kr/tiac/univ/srec/srlm/views/findWebScregModDscList.do"
    }
   ],
   "url": "https://www.dankook.ac.kr/web/kor/register1",
@@ -813,19 +894,23 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "학사지원",
-    "en": "Academic Support"
+    "en": "Academic Support",
+    "u": "https://www.dankook.ac.kr/web/kor/%ED%95%99%EC%82%AC%EC%A7%80%EC%9B%90"
    },
    {
     "ko": "학적·성적·졸업",
-    "en": "Records·Grades·Graduation"
+    "en": "Records·Grades·Graduation",
+    "u": "https://www.dankook.ac.kr/web/kor/%ED%95%99%EC%A0%81%E3%86%8D%EC%84%B1%EC%A0%81%E3%86%8D%EC%A1%B8%EC%97%85"
    },
    {
     "ko": "성적",
-    "en": "Grades"
+    "en": "Grades",
+    "u": "https://www.dankook.ac.kr/web/kor/-462"
    }
   ],
   "url": "https://www.dankook.ac.kr/web/kor/-462",
@@ -837,6 +922,11 @@
   "contact": {
    "ko": "통합콜센터 1899-3700",
    "en": "Call center 1899-3700"
+  },
+  "act": {
+   "ko": "최종성적 조회",
+   "en": "Final grades",
+   "u": "https://webinfo.dankook.ac.kr/tiac/univ/cret/gdim/views/findTkcrsGrWList.do"
   }
  },
  {
@@ -877,15 +967,18 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "학사지원",
-    "en": "Academic Support"
+    "en": "Academic Support",
+    "u": "https://www.dankook.ac.kr/web/kor/%ED%95%99%EC%82%AC%EC%A7%80%EC%9B%90"
    },
    {
     "ko": "학사정보",
-    "en": "Academic Info"
+    "en": "Academic Info",
+    "u": "https://www.dankook.ac.kr/web/kor/-2014-"
    },
    {
     "ko": "학사일정 → '목록' 보기",
@@ -943,7 +1036,7 @@
     "en": "Instructor"
    }
   ],
-  "url": "https://www.dankook.ac.kr/web/kor/edu_info",
+  "url": "https://webinfo.dankook.ac.kr/tiac/univ/lssn/bztm/views/findAbseWithLeavForm.do",
   "src": "https://www.dankook.ac.kr/web/kor/edu_info",
   "note": {
    "ko": "단국대 공식 홈페이지에 유고결석 기준·신청 메뉴가 명시돼 있지 않아요. 증빙서류(진단서 등)를 준비해 소속 대학 교학행정팀과 담당 교수님께 확인하세요.",
@@ -952,6 +1045,11 @@
   "contact": {
    "ko": "교학행정팀 · 1899-3700",
    "en": "College office · 1899-3700"
+  },
+  "act": {
+   "ko": "유고결석신청",
+   "en": "Excused absence form",
+   "u": "https://webinfo.dankook.ac.kr/tiac/univ/lssn/bztm/views/findAbseWithLeavForm.do"
   }
  },
  {
@@ -998,7 +1096,8 @@
   "path": [
    {
     "ko": "e-Campus (nlms.dankook.ac.kr)",
-    "en": "e-Campus (nlms)"
+    "en": "e-Campus (nlms)",
+    "u": "https://nlms.dankook.ac.kr/"
    },
    {
     "ko": "교과목 선택",
@@ -1047,11 +1146,13 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "교원정보",
-    "en": "Faculty Directory"
+    "en": "Faculty Directory",
+    "u": "https://portal.dankook.ac.kr/ctt/dku/profinfo/main"
    },
    {
     "ko": "이름 검색",
@@ -1109,7 +1210,8 @@
   "path": [
    {
     "ko": "영웅스토리 (youngwoong.dankook.ac.kr)",
-    "en": "Young熊Story"
+    "en": "Young熊Story",
+    "u": "https://youngwoong.dankook.ac.kr/"
    },
    {
     "ko": "비교과 프로그램",
@@ -1165,7 +1267,8 @@
   "path": [
    {
     "ko": "대학일자리+센터 (job.dankook.ac.kr)",
-    "en": "University Job+ Center"
+    "en": "University Job+ Center",
+    "u": "https://job.dankook.ac.kr/"
    }
   ],
   "url": "https://job.dankook.ac.kr/",
@@ -1209,19 +1312,23 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "학사지원",
-    "en": "Academic Support"
+    "en": "Academic Support",
+    "u": "https://www.dankook.ac.kr/web/kor/%ED%95%99%EC%82%AC%EC%A7%80%EC%9B%90"
    },
    {
     "ko": "등록·장학",
-    "en": "Tuition·Scholarship"
+    "en": "Tuition·Scholarship",
+    "u": "https://www.dankook.ac.kr/web/kor/%EB%93%B1%EB%A1%9D/%EC%9E%A5%ED%95%99"
    },
    {
     "ko": "장학금 지급기준",
-    "en": "Scholarship criteria"
+    "en": "Scholarship criteria",
+    "u": "https://www.dankook.ac.kr/web/kor/-450"
    }
   ],
   "url": "https://www.dankook.ac.kr/web/kor/-450",
@@ -1233,6 +1340,11 @@
   "contact": {
    "ko": "교학행정팀 · 1899-3700",
    "en": "College office · 1899-3700"
+  },
+  "act": {
+   "ko": "성적장학신청",
+   "en": "Merit scholarship application",
+   "u": "https://webinfo.dankook.ac.kr/tiac/univ/efln/sssm/views/findGrSchlrApl.do"
   }
  },
  {
@@ -1268,19 +1380,23 @@
   "path": [
    {
     "ko": "웹정보시스템",
-    "en": "Web Info System"
+    "en": "Web Info System",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
     "ko": "성적",
-    "en": "Grades"
+    "en": "Grades",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
     "ko": "공인토익지원금 신청",
-    "en": "TOEIC subsidy"
+    "en": "TOEIC subsidy",
+    "u": "https://webinfo.dankook.ac.kr/tiac/univ/cret/auem/views/findOaengSprtAmtAplForm.do"
    },
    {
     "ko": "토익신청현황",
-    "en": "Application status"
+    "en": "Application status",
+    "u": "https://webinfo.dankook.ac.kr/tiac/univ/cret/auem/views/findOaengSprtAmtAplForm.do"
    }
   ],
   "url": "https://www.dankook.ac.kr/web/kor/%EA%B3%B5%EC%9D%B8%ED%86%A0%EC%9D%B5%EC%8B%9C%ED%97%98",
@@ -1330,19 +1446,23 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "대학생활",
-    "en": "Campus Life"
+    "en": "Campus Life",
+    "u": "https://www.dankook.ac.kr/web/kor/%EB%8C%80%ED%95%99%EC%83%9D%ED%99%9C"
    },
    {
     "ko": "제증명·학생증",
-    "en": "Certificates·ID"
+    "en": "Certificates·ID",
+    "u": "https://www.dankook.ac.kr/web/kor/%EC%A0%9C%EC%A6%9D%EB%AA%85%E3%86%8D%ED%95%99%EC%83%9D%EC%A6%9D"
    },
    {
     "ko": "인터넷증명서발급",
-    "en": "Online certificates"
+    "en": "Online certificates",
+    "u": "https://www.dankook.ac.kr/web/kor/-468"
    }
   ],
   "url": "https://www.dankook.ac.kr/web/kor/-468",
@@ -1384,15 +1504,18 @@
   "path": [
    {
     "ko": "포털 (portal.dankook.ac.kr)",
-    "en": "Portal"
+    "en": "Portal",
+    "u": "https://portal.dankook.ac.kr/"
    },
    {
     "ko": "통합로그인",
-    "en": "Single sign-on"
+    "en": "Single sign-on",
+    "u": "https://portal.dankook.ac.kr/"
    },
    {
     "ko": "Gmail/M365",
-    "en": "Gmail/M365"
+    "en": "Gmail/M365",
+    "u": "https://cms.dankook.ac.kr/web/gmail"
    }
   ],
   "url": "https://cms.dankook.ac.kr/web/gmail",
@@ -1442,15 +1565,18 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "캠퍼스 안내",
-    "en": "Campus Guide"
+    "en": "Campus Guide",
+    "u": "https://www.dankook.ac.kr/web/kor/%EC%BA%A0%ED%8D%BC%EC%8A%A4-%EC%95%88%EB%82%B4"
    },
    {
     "ko": "셔틀버스 운행안내",
-    "en": "Shuttle Bus"
+    "en": "Shuttle Bus",
+    "u": "https://www.dankook.ac.kr/web/kor/%EC%85%94%ED%8B%80%EB%B2%84%EC%8A%A4-%EC%9A%B4%ED%96%89%EC%95%88%EB%82%B4"
    }
   ],
   "url": "https://www.dankook.ac.kr/web/kor/%EC%85%94%ED%8B%80%EB%B2%84%EC%8A%A4-%EC%9A%B4%ED%96%89%EC%95%88%EB%82%B4",
@@ -1498,7 +1624,8 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "천안캠퍼스",
@@ -1559,19 +1686,23 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "대학생활",
-    "en": "Campus Life"
+    "en": "Campus Life",
+    "u": "https://www.dankook.ac.kr/web/kor/%EB%8C%80%ED%95%99%EC%83%9D%ED%99%9C"
    },
    {
     "ko": "시설이용",
-    "en": "Facilities"
+    "en": "Facilities",
+    "u": "https://www.dankook.ac.kr/web/kor/%EC%8B%9C%EC%84%A4%EC%9D%B4%EC%9A%A9"
    },
    {
     "ko": "편의시설 → 학생식당 주간메뉴",
-    "en": "Cafeteria weekly menu"
+    "en": "Cafeteria weekly menu",
+    "u": "https://www.dankook.ac.kr/web/kor/1947_commons"
    }
   ],
   "url": "https://www.dankook.ac.kr/web/kor/1947_commons",
@@ -1627,7 +1758,8 @@
   "path": [
    {
     "ko": "도서관 홈페이지",
-    "en": "Library website"
+    "en": "Library website",
+    "u": "https://lib.dankook.ac.kr/"
    },
    {
     "ko": "죽전 lib / 천안 libc",
@@ -1675,7 +1807,8 @@
   "path": [
    {
     "ko": "생활관 홈페이지 (domi.dankook.ac.kr)",
-    "en": "Dormitory website"
+    "en": "Dormitory website",
+    "u": "https://domi.dankook.ac.kr/?intro=1"
    }
   ],
   "url": "https://domi.dankook.ac.kr/?intro=1",
@@ -1714,19 +1847,23 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "대학생활",
-    "en": "Campus Life"
+    "en": "Campus Life",
+    "u": "https://www.dankook.ac.kr/web/kor/%EB%8C%80%ED%95%99%EC%83%9D%ED%99%9C"
    },
    {
     "ko": "학생활동",
-    "en": "Student Activities"
+    "en": "Student Activities",
+    "u": "https://www.dankook.ac.kr/web/kor/%ED%95%99%EC%83%9D%ED%99%9C%EB%8F%99"
    },
    {
     "ko": "동아리",
-    "en": "Clubs"
+    "en": "Clubs",
+    "u": "https://www.dankook.ac.kr/web/kor/%EB%8F%99%EC%95%84%EB%A6%AC"
    }
   ],
   "url": "https://www.dankook.ac.kr/web/kor/%EB%8F%99%EC%95%84%EB%A6%AC",
@@ -1738,6 +1875,11 @@
   "contact": {
    "ko": "동아리연합회",
    "en": "Club federation"
+  },
+  "act": {
+   "ko": "동아리 회원명부 등록",
+   "en": "Club member registration",
+   "u": "https://webinfo.dankook.ac.kr/tiac/univ/stud/cbmg/views/findClubJoinApl.do"
   }
  },
  {
@@ -1825,15 +1967,18 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "대학생활",
-    "en": "Campus Life"
+    "en": "Campus Life",
+    "u": "https://www.dankook.ac.kr/web/kor/%EB%8C%80%ED%95%99%EC%83%9D%ED%99%9C"
    },
    {
     "ko": "시설이용",
-    "en": "Facilities"
+    "en": "Facilities",
+    "u": "https://www.dankook.ac.kr/web/kor/%EC%8B%9C%EC%84%A4%EC%9D%B4%EC%9A%A9"
    }
   ],
   "url": "https://www.dankook.ac.kr/web/kor/%EC%8B%9C%EC%84%A4%EC%9D%B4%EC%9A%A9",
@@ -1882,15 +2027,18 @@
   "path": [
    {
     "ko": "단국대 홈페이지",
-    "en": "DKU website"
+    "en": "DKU website",
+    "u": "https://www.dankook.ac.kr/web/kor"
    },
    {
     "ko": "대학생활",
-    "en": "Campus Life"
+    "en": "Campus Life",
+    "u": "https://www.dankook.ac.kr/web/kor/%EB%8C%80%ED%95%99%EC%83%9D%ED%99%9C"
    },
    {
     "ko": "학생지원",
-    "en": "Student Support"
+    "en": "Student Support",
+    "u": "https://www.dankook.ac.kr/web/kor/counsel"
    },
    {
     "ko": "학생상담",
@@ -1906,6 +2054,11 @@
   "contact": {
    "ko": "대학생활상담센터",
    "en": "Counseling center"
+  },
+  "act": {
+   "ko": "상담신청",
+   "en": "Counseling request",
+   "u": "https://webinfo.dankook.ac.kr/tiac/univ/cusl/cslm/views/findCuslApl.do"
   }
  },
  {
@@ -1944,7 +2097,8 @@
   "path": [
    {
     "ko": "Office of International Affairs",
-    "en": "Office of International Affairs"
+    "en": "Office of International Affairs",
+    "u": "https://www.dankook.ac.kr/web/international/-13"
    },
    {
     "ko": "globaldku@dankook.ac.kr",

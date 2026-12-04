@@ -279,3 +279,71 @@ KB = [
          "The Office of International Affairs handles exchanges and international education. Email globaldku@dankook.ac.kr for international affairs and admissions."),
   contact=S("globaldku@dankook.ac.kr","globaldku@dankook.ac.kr")),
 ]
+
+# ── 단계별 바로가기 ─────────────────────────────────────────────
+# 경로의 각 단계 이름 → 그 단계 화면 주소 (2026-12-04 단국대 홈페이지 메뉴에서 확인)
+E = lambda s: H + __import__("urllib.parse").parse.quote(s)
+PUBLIC_LINKS = {
+    "단국대 홈페이지": "https://www.dankook.ac.kr/web/kor",
+    "학사지원": E("학사지원"), "학사정보": H + "-2014-",  # 메뉴 제목 주소(edu_info)는 홈으로 넘어가서 첫 하위 메뉴로 "학사일정 → '목록' 보기": H + "-2014-",
+    "수업·전공": E("수업"), "수강신청": H + "-452", "다전공": H + "-457",
+    "강의시간표(죽전/천안)": "https://webinfo.dankook.ac.kr/tiac/univ/lssn/lpci/views/lssnPopup/tmtbl.do",
+    "'2026 동계계절학기' 선택": "https://webinfo.dankook.ac.kr/tiac/univ/lssn/lpci/views/lssnPopup/tmtbl.do",
+    "학적·성적·졸업": E("학적ㆍ성적ㆍ졸업"), "성적": H + "-462", "조기졸업/졸업논문/졸업": H + "thesis",
+    "등록·장학": E("등록/장학"), "장학금 지급기준": H + "-450",
+    "대학생활": E("대학생활"), "학생지원": H + "counsel",  # 메뉴 제목 주소는 홈으로 넘어가서 첫 하위 메뉴로 "학생상담": H + "counsel",
+    "제증명·학생증": E("제증명ㆍ학생증"), "인터넷증명서발급": H + "-468",
+    "학생활동": E("학생활동"), "동아리": E("동아리"), "시설이용": E("시설이용"),
+    "편의시설 → 학생식당 주간메뉴": H + "1947_commons",
+    "캠퍼스 안내": E("캠퍼스-안내"), "셔틀버스 운행안내": E("셔틀버스-운행안내"),
+    "교원정보": "https://portal.dankook.ac.kr/ctt/dku/profinfo/main",
+    "웹정보시스템": WEB, "e-Campus (nlms.dankook.ac.kr)": "https://nlms.dankook.ac.kr/",
+    "영웅스토리 (youngwoong.dankook.ac.kr)": "https://youngwoong.dankook.ac.kr/",
+    "대학일자리+센터 (job.dankook.ac.kr)": "https://job.dankook.ac.kr/",
+    "도서관 홈페이지": "https://lib.dankook.ac.kr/", "생활관 홈페이지 (domi.dankook.ac.kr)": "https://domi.dankook.ac.kr/?intro=1",
+    "포털 (portal.dankook.ac.kr)": "https://portal.dankook.ac.kr/", "통합로그인": "https://portal.dankook.ac.kr/",
+    "Gmail/M365": "https://cms.dankook.ac.kr/web/gmail",
+    "Office of International Affairs": "https://www.dankook.ac.kr/web/international/-13",
+    "휴학/복학 신청": H + "register1",
+}
+# 웹정보시스템 안쪽 메뉴 (로그인 필요). 주소를 열면 로그인 뒤 그 화면으로 돌아와요.
+W = "https://webinfo.dankook.ac.kr"
+WEBINFO_LINKS = {  # 2026-12-04 웹정보시스템 메뉴에서 확인
+    "학사정보": WEB, "졸업관리": WEB, "성적관리": WEB, "성적": WEB,
+    "자가진단 시뮬레이션": W + "/tiac/univ/grad/gasm/views/findGrdtObjrDscGeneration.do",
+    "자가진단 시뮬레이션에서 졸업요건 먼저 점검": W + "/tiac/univ/grad/gasm/views/findGrdtObjrDscGeneration.do",
+    "자가진단 시뮬레이션 → 이수과정 시뮬레이션": W + "/tiac/univ/grad/gasm/views/findGrdtObjrDscGeneration.do",
+    "공인외국어 입력 및 조회": W + "/tiac/univ/cret/auem/views/findOaengAplForm.do",
+    "신규 → 성적표 첨부 → 저장": W + "/tiac/univ/cret/auem/views/findOaengAplForm.do",
+    "공인토익지원금 신청": W + "/tiac/univ/cret/auem/views/findOaengSprtAmtAplForm.do",
+    "토익신청현황": W + "/tiac/univ/cret/auem/views/findOaengSprtAmtAplForm.do",
+    "수강계획도우미에 담기": W + "/tiac/univ/lssn/tcam/views/findTkcrsPlHlper.do",
+    "신청일에 수강신청 시스템 로그인": W + "/tiac/univ/lssn/tcam/views/findTkcrsAplMv.do",
+    "휴학/복학 신청": W + "/tiac/univ/srec/srlm/views/findWebScregModDscList.do",
+}
+# 안내 페이지와 별개로, 웹정보시스템에서 바로 신청·조회하는 화면
+ACT = {
+    "absence": ("유고결석신청", "Excused absence form", "/tiac/univ/lssn/bztm/views/findAbseWithLeavForm.do"),
+    "volunteer": ("사회봉사 입력 및 조회", "Community service record", "/tiac/univ/cret/rgcm/views/findSvcAplForm.do"),
+    "grades": ("최종성적 조회", "Final grades", "/tiac/univ/cret/gdim/views/findTkcrsGrWList.do"),
+    "double-major": ("전공신청", "Major application", "/tiac/univ/srec/mamg/views/findSregMjDscMamgList.do"),
+    "drop-add": ("수강철회 신청", "Course withdrawal", "/tiac/univ/lssn/tcam/views/findTkcrsWd.do"),
+    "scholarship": ("성적장학신청", "Merit scholarship application", "/tiac/univ/efln/sssm/views/findGrSchlrApl.do"),
+    "seasonal": ("계절학기 수강확인", "Seasonal course confirmation", "/tiac/univ/lssn/sstm/views/findSznSemTkcrsCfm.do"),
+    "counsel": ("상담신청", "Counseling request", "/tiac/univ/cusl/cslm/views/findCuslApl.do"),
+    "clubs": ("동아리 회원명부 등록", "Club member registration", "/tiac/univ/stud/cbmg/views/findClubJoinApl.do"),
+    "timetable": ("수강시간표", "My class timetable", "/tiac/univ/lssn/ttmg/views/findTkcrsTmtblList.do"),
+    "register": ("수강신청", "Course registration", "/tiac/univ/lssn/tcam/views/findTkcrsAplMv.do"),
+}
+
+for _k in KB:
+    if _k["url"] == H + "edu_info":  # 홈으로 넘어가는 주소 → 웹정보 신청 화면
+        _k["url"] = W + ACT.get(_k["id"], ("", "", "/main.do"))[2] if _k["id"] in ACT else WEB
+    inner = _k["path"][0]["ko"] == "웹정보시스템"
+    for _i, _p in enumerate(_k["path"]):
+        name = _p["ko"]
+        u = (WEBINFO_LINKS.get(name) if inner and _i > 0 else None) or (None if inner and _i > 0 else PUBLIC_LINKS.get(name))
+        if u: _p["u"] = u
+    if _k["id"] in ACT:
+        a = ACT[_k["id"]]
+        _k["act"] = {"ko": a[0], "en": a[1], "u": W + a[2]}

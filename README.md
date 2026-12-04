@@ -261,6 +261,7 @@ build.py · dev.mjs    빌드 · 로컬 개발 서버
 - 단국대학교 공식 홈페이지 학사지원·대학생활 메뉴 ([`docs/sources.md`](docs/sources.md))
 - 에브리타임 단국대 게시판 검색 결과 (2026-12-04 수집, 수작업 분류)
 - 폰트: Pretendard, Geist (SIL OFL 1.1) · 아이콘: Lucide (ISC), Simple Icons (CC0)
+- 답변 캐릭터 ‘단웅이’: 단국대학교 공식 캐릭터 (단국대 홈페이지 상징 페이지 이미지, 저작권은 단국대학교)
 
 <br>
 

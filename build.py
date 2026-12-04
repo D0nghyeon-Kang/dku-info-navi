@@ -17,6 +17,7 @@ assert len({k["id"] for k in KB}) == len(KB), "지식베이스 id 중복"
 app = (ROOT / "src" / "app_template.html").read_text(encoding="utf-8").replace("__KB__", embed(KB))
 (ROOT / "app" / "index.html").write_text(app, encoding="utf-8")
 (ROOT / "site" / "app" / "index.html").write_text(app, encoding="utf-8")
+(ROOT / "site" / "app" / "danwoong.png").write_bytes((ROOT / "app" / "danwoong.png").read_bytes())
 (ROOT / "site" / "api" / "_kb.js").write_text(
     "// build.py 가 만든 파일이에요. 직접 고치지 말고 src/kb.py 를 고친 뒤 build.py 를 실행하세요.\nexport const KB = "
     + json.dumps([{k: e[k] for k in ("id", "t", "kw")} for e in KB], ensure_ascii=False) + ";\n", encoding="utf-8")

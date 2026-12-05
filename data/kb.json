@@ -63,8 +63,8 @@
   "url": "https://webinfo.dankook.ac.kr/main.do",
   "src": "https://www.dankook.ac.kr/web/kor/-461",
   "note": {
-   "ko": "영역별 부족 학점, 다전공 이수 결과, 졸업 가능 여부를 한 화면에서 진단해요. 희망 전공을 골라 이수기준 학점도 미리 볼 수 있어요.",
-   "en": "Shows missing credits by area, double-major progress and whether you can graduate. You can also simulate another major's requirements."
+   "ko": "영역별 부족 학점, 다전공 이수 결과, 졸업 가능 여부를 한 화면에서 진단해요. 희망 전공을 골라 이수기준 학점도 미리 볼 수 있어요. 총 이수 학점만 빠르게 볼 때는 로그인한 포털 첫 화면에서도 보여요(학생 확인).",
+   "en": "Shows missing credits by area, double-major progress and whether you can graduate. You can also simulate another major's requirements. For a quick look at total credits, the portal home page also shows them after you log in (student-reported)."
   },
   "contact": {
    "ko": "통합콜센터 1899-3700",
@@ -1708,8 +1708,8 @@
   "url": "https://www.dankook.ac.kr/web/kor/1947_commons",
   "src": "https://www.dankook.ac.kr/web/kor/-522",
   "note": {
-   "ko": "죽전은 혜당관 1층 1947_commons, 천안은 1947_commons_2 페이지에서 주간 메뉴를 봐요. '천원의 아침' 별도 메뉴 위치는 공식 페이지에 명시돼 있지 않아요.",
-   "en": "Jukjeon: 1947_commons (Hyedang Hall 1F); Cheonan: 1947_commons_2. The ₩1,000 breakfast menu location isn't stated officially."
+   "ko": "죽전은 혜당관 1층 1947_commons, 천안은 1947_commons_2 페이지에서 주간 메뉴를 봐요. '천원의 아침' 별도 메뉴 위치는 공식 페이지에 명시돼 있지 않아요. 로그인한 포털 첫 화면에서도 식단을 볼 수 있어요(학생 확인).",
+   "en": "Jukjeon: 1947_commons (Hyedang Hall 1F); Cheonan: 1947_commons_2. The ₩1,000 breakfast menu location isn't stated officially. The portal home page also shows the menu after you log in (student-reported)."
   },
   "contact": {
    "ko": "통합콜센터 1899-3700",

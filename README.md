@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=aABikeFfVnI"><img src="https://img.shields.io/badge/시연_영상-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="시연 영상"></a>
+  <a href="https://youtu.be/vHNkyG0XRJ0"><img src="https://img.shields.io/badge/시연_영상-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="시연 영상"></a>
 </p>
 
 <p align="center">
@@ -68,7 +68,7 @@
   </tr>
 </table>
 
-<p align="center">▶ 전체 흐름은 <a href="https://www.youtube.com/watch?v=aABikeFfVnI"><b>시연 영상(55초, YouTube)</b></a>에서 볼 수 있어요.</p>
+<p align="center">▶ 전체 흐름은 <a href="https://youtu.be/vHNkyG0XRJ0"><b>시연 영상(55초, YouTube)</b></a>에서 볼 수 있어요.</p>
 
 ### 📱 모바일
 

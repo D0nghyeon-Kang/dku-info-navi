@@ -129,8 +129,8 @@ nav.tabs svg,nav.top svg{flex:none}
 #favs .tl{display:flex;gap:.375rem;margin-top:.25rem}
 #favs .tl button{font-size:.75rem;padding:.125rem .5rem;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mute);cursor:pointer;min-height:1.75rem}
 #favs .empty{font-size:.8125rem;color:var(--mute);margin:0 0 .5rem}
-#favs .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:.25rem}
-#favs .chips .chip{flex:none;min-height:2.25rem;font-size:.8125rem;padding:.25rem .75rem;background:var(--bg);white-space:nowrap}
+#favs .chips{flex-wrap:wrap;gap:.375rem}
+#favs .chips .chip{flex:0 1 auto;max-width:100%;min-height:2.25rem;font-size:.8125rem;padding:.25rem .75rem;background:var(--bg);white-space:nowrap}
 .star{all:unset;cursor:pointer;margin-left:.375rem;font-size:1.125rem;line-height:1;color:var(--mute);vertical-align:.05rem;border-radius:.25rem;padding:.125rem}
 .star[aria-pressed=true]{color:#e8a300}
 .star:focus-visible{outline:2px solid var(--b500)}
@@ -149,8 +149,8 @@ nav.tabs svg,nav.top svg{flex:none}
 .sys h3{margin:0;font-size:1rem;display:flex;align-items:center;justify-content:space-between;gap:.5rem}
 .sys h3 a{font-size:.8125rem;font-weight:600;color:var(--bdeep);white-space:nowrap}
 .sys p{margin:.25rem 0 .5rem;font-size:.9375rem;color:var(--ink);line-height:1.55}
-.sys .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
-.sys .chips .chip{flex:none;white-space:nowrap;min-height:2.25rem;font-size:.8125rem;padding:.25rem .75rem;background:var(--bg)}
+.sys .chips{flex-wrap:wrap;gap:.375rem}
+.sys .chips .chip{flex:0 1 auto;max-width:100%;min-height:2.25rem;font-size:.8125rem;padding:.25rem .75rem;background:var(--bg)}
 .first{margin:.5rem 0 0;padding-left:1.25rem}
 .first li{margin:.375rem 0}
 .first button{all:unset;cursor:pointer;color:var(--ink);text-decoration:underline;text-underline-offset:.2em}

@@ -8,7 +8,7 @@ W, H = 1280, 720
 cv = Image.new('RGBA', (W, H), R.BG + (255,))
 # 왼쪽 배경: 흐린 에타 카드 더미
 rnd = random.Random(11)
-files = sorted(glob.glob('/home/claude/dku-info-navi/data/cards/*.png')); rnd.shuffle(files)
+files = sorted(glob.glob('/home/claude/dku-info-navi/data/private/cards/*.png')); rnd.shuffle(files)
 layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
 for f in files[:26]:
     im = Image.open(f).convert('RGBA'); s = rnd.uniform(0.26, 0.32)

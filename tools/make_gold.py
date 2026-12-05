@@ -4,7 +4,7 @@
 """
 import json, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-OUT = ROOT / 'data' / 'gold.json'
+OUT = ROOT / 'data' / 'private' / 'gold.json'
 if OUT.exists() and json.loads(OUT.read_text(encoding='utf-8')).get('reviewed_by_human'):
     sys.exit('gold.json 은 이미 사람이 검토했어요. 덮어쓰지 않아요.')
 
@@ -32,7 +32,7 @@ NOTE = {11: '교내대회 총장상 혜택 — 맞는 경로 없음', 15: '추�
         87: '근로 출근부 앱 — 경로 없음', 90: '근로장학 구하기 — 경로 없음', 98: '교재 구매 — 경로 없음',
         100: '귀향버스 — 총학 운영, 경로 없음', 102: 'HUSS/COSS 신청 — 확실한 경로 없음', 106: '첨단산업융합학부 수업 장소 — 경로 없음'}
 
-posts = json.loads((ROOT / 'data' / 'summary.json').read_text(encoding='utf-8'))['posts']
+posts = json.loads((ROOT / 'data' / 'private' / 'summary.json').read_text(encoding='utf-8'))['posts']
 assert len(posts) == len(G) == 112
 items = [{'i': i, 'q': f"{p['title']} / {p['body'][:40]}", 'ids': G[i], **({'note': NOTE[i]} if i in NOTE else {})} for i, p in enumerate(posts)]
 OUT.write_text(json.dumps({

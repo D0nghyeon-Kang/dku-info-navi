@@ -135,7 +135,7 @@ class S1:
     dur = 7.0
     def __init__(self):
         rnd = random.Random(7)
-        files = sorted(glob.glob('/home/claude/dku-info-navi/data/cards/*.png')); rnd.shuffle(files)
+        files = sorted(glob.glob('/home/claude/dku-info-navi/data/private/cards/*.png')); rnd.shuffle(files)
         self.cards = []
         N = len(files)
         for i, f in enumerate(files):

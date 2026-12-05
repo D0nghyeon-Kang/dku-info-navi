@@ -1,7 +1,7 @@
 """앱·인트로 HTML을 다시 만든다.
 - app/index.html, site/app/index.html ← src/app_template.html + src/kb.py (지식베이스)
 - site/api/_kb.js  ← src/kb.py (AI 함수가 고를 수 있는 경로 목록)
-- intro/index.html ← src/intro_template.html + data/summary.json
+- intro/index.html ← src/intro_template.html + data/private/summary.json (원문이 있을 때만)
 사용: python3 build.py
 """
 import json, sys, pathlib
@@ -25,7 +25,12 @@ for _f in ["danwoong.png", "manifest.webmanifest", "sw.js", "icons/icon-192.png"
 (ROOT / "site" / "api" / "_kb.js").write_text(
     "// build.py 가 만든 파일이에요. 직접 고치지 말고 src/kb.py 를 고친 뒤 build.py 를 실행하세요.\nexport const KB = "
     + json.dumps([{k: e[k] for k in ("id", "t", "kw", "ok", "path", "note", "contact", "url", "src")} for e in KB], ensure_ascii=False) + ";\n", encoding="utf-8")
-summary = json.loads((ROOT / "data" / "summary.json").read_text(encoding="utf-8"))
-intro = (ROOT / "src" / "intro_template.html").read_text(encoding="utf-8").replace("__DATA__", embed(summary))
-(ROOT / "intro" / "index.html").write_text(intro, encoding="utf-8")
-print(f"app: {len(KB)}개 경로 · intro: 게시글 {summary['total']}건")
+_priv = ROOT / "data" / "private" / "summary.json"   # 에타 원문이 든 비공개 파일(저장소에 없음)
+if _priv.exists():
+    summary = json.loads(_priv.read_text(encoding="utf-8"))
+    intro = (ROOT / "src" / "intro_template.html").read_text(encoding="utf-8").replace("__DATA__", embed(summary))
+    (ROOT / "intro").mkdir(exist_ok=True)
+    (ROOT / "intro" / "index.html").write_text(intro, encoding="utf-8")
+else:
+    summary = json.loads((ROOT / "data" / "summary.json").read_text(encoding="utf-8"))
+print(f"app: {len(KB)}개 경로 · 에타 질문 {summary['total']}건" + ("" if _priv.exists() else " (원문 없음: intro 건너뜀)"))

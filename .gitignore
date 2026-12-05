@@ -3,3 +3,7 @@ __pycache__/
 .DS_Store
 site/.taste-skill/
 site/shots/
+
+# 에타 게시글 원문(제목·본문·글 ID)·카드 이미지는 공개하지 않아요
+data/private/
+intro/

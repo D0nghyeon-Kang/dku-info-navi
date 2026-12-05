@@ -1,4 +1,4 @@
-// 빌드된 app/index.html 의 search()/clarify() 를 그대로 꺼내 정답 라벨(data/gold.json)로 채점한다.
+// 빌드된 app/index.html 의 search()/clarify() 를 그대로 꺼내 정답 라벨(data/private/gold.json, 비공개)로 채점한다.
 // 실행: python3 build.py && node tests/search.test.js
 // top-1   : 정답이 있는 질문에서 1등 카드가 정답 중 하나
 // top-3   : 정답이 3등 안에 있음
@@ -24,8 +24,11 @@ assert.ok(clarify('셔틀이요', [], true), '"셔틀이요"도 되묻기');
 assert.equal(clarify('졸업요건 어디서 봐요', search('졸업요건 어디서 봐요'), false), null, '보통 질문은 되묻지 않음');
 assert.ok(clarify('exam', [], true), '영어 한 단어도 되묻기');
 
-const gold = JSON.parse(fs.readFileSync(path.join(root, 'data/gold.json'), 'utf8'));
-const posts = JSON.parse(fs.readFileSync(path.join(root, 'data/summary.json'), 'utf8')).posts;
+// 에타 질문 원문은 공개하지 않아 저장소에 없어요(data/private/). 없으면 기본 검사만 하고 끝내요.
+const priv = path.join(root, 'data/private');
+if (!fs.existsSync(path.join(priv, 'gold.json'))) { console.log('기본 검사 통과 · 에타 질문 재현은 원문(data/private/)이 있을 때만 실행돼요'); process.exit(0); }
+const gold = JSON.parse(fs.readFileSync(path.join(priv, 'gold.json'), 'utf8'));
+const posts = JSON.parse(fs.readFileSync(path.join(priv, 'summary.json'), 'utf8')).posts;
 let top1 = 0, top3 = 0, labeled = 0, empty = 0, wrong = 0, nolink = 0, asked = 0, sure = 0; const misses = [];
 for (const g of gold.items) {
   const p = posts[g.i], q = `${p.title} ${p.body}`;

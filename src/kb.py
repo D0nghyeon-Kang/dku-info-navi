@@ -105,11 +105,11 @@ KB = [
   contact=S("해당 전공 학과장 · 1899-3700","Department chair · 1899-3700")),
  dict(id="leave", cat="grad", ok=True, months=[1,2,3,6,7,8,9,12],
   t=S("휴학·복학 신청", "Leave of absence / return"),
-  kw=["휴학","복학","학기중 휴학","군휴학","입대","질병휴학","leave of absence","take a semester off","return to school","military leave"],
-  path=[S("웹정보시스템","Web Info System"),S("휴학/복학 신청","Leave/Return request")],
+  kw=["휴학","복학","휴학 신청","복학 신청","학적변동","학적 변동","학기중 휴학","군휴학","입대","질병휴학","leave of absence","take a semester off","return to school","military leave"],
+  path=[S("웹정보시스템","Web Info System"),S("학사정보","Academic info"),S("학적관리","Student records"),S("학적변동신청 (휴학·복학)","Status change request (leave/return)")],
   url=H+"register1", src=H+"register1",
-  note=S("일반휴학은 학기 종료부터 개강 후 1개월(3/30, 9/30)까지, 재학생은 지도교수 상담이 먼저예요. 부득이하면 개강 31~50일에 등록금 2/3 반환으로 신청 가능해요. 질병·육아 서류는 학사팀에 내요.",
-         "General leave: from semester end to 1 month after start (Mar 30 / Sep 30); enrolled students consult their advisor first. Days 31–50 possible with 2/3 refund. Medical/childcare documents go to Academic Affairs."),
+  note=S("메뉴 이름이 '휴학'이 아니라 '학적변동신청'이라 수업·수강 쪽에서 찾다가 헤매기 쉬워요(학우 테스트). 일반휴학은 학기 종료부터 개강 후 1개월(3/30, 9/30)까지, 재학생은 지도교수 상담이 먼저예요. 부득이하면 개강 31~50일에 등록금 2/3 반환으로 신청 가능해요. 질병·육아 서류는 학사팀에 내요.",
+         "The menu is called 'Status change request', not 'leave', so it's easy to look in the wrong place (student test). General leave: from semester end to 1 month after start (Mar 30 / Sep 30); enrolled students consult their advisor first. Days 31–50 possible with 2/3 refund. Medical/childcare documents go to Academic Affairs."),
   contact=S("학사팀 · 1899-3700","Academic Affairs · 1899-3700")),
  dict(id="grades", cat="class", ok=True, months=[1,2,4,6,7,10,12],
   t=S("성적·평가방식(상대/절대/P·F)·재수강", "Grades, grading types, retakes"),
@@ -320,6 +320,7 @@ WEBINFO_LINKS = {  # 2026-12-04 웹정보시스템 메뉴에서 확인
     "수강계획도우미에 담기": W + "/tiac/univ/lssn/tcam/views/findTkcrsPlHlper.do",
     "신청일에 수강신청 시스템 로그인": W + "/tiac/univ/lssn/tcam/views/findTkcrsAplMv.do",
     "휴학/복학 신청": W + "/tiac/univ/srec/srlm/views/findWebScregModDscList.do",
+    "학적관리": WEB, "학적변동신청 (휴학·복학)": W + "/tiac/univ/srec/srlm/views/findWebScregModDscList.do",
 }
 # 안내 페이지와 별개로, 웹정보시스템에서 바로 신청·조회하는 화면
 ACT = {

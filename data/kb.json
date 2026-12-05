@@ -824,6 +824,10 @@
   "kw": [
    "휴학",
    "복학",
+   "휴학 신청",
+   "복학 신청",
+   "학적변동",
+   "학적 변동",
    "학기중 휴학",
    "군휴학",
    "입대",
@@ -840,16 +844,26 @@
     "u": "https://webinfo.dankook.ac.kr/main.do"
    },
    {
-    "ko": "휴학/복학 신청",
-    "en": "Leave/Return request",
+    "ko": "학사정보",
+    "en": "Academic info",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
+   },
+   {
+    "ko": "학적관리",
+    "en": "Student records",
+    "u": "https://webinfo.dankook.ac.kr/main.do"
+   },
+   {
+    "ko": "학적변동신청 (휴학·복학)",
+    "en": "Status change request (leave/return)",
     "u": "https://webinfo.dankook.ac.kr/tiac/univ/srec/srlm/views/findWebScregModDscList.do"
    }
   ],
   "url": "https://www.dankook.ac.kr/web/kor/register1",
   "src": "https://www.dankook.ac.kr/web/kor/register1",
   "note": {
-   "ko": "일반휴학은 학기 종료부터 개강 후 1개월(3/30, 9/30)까지, 재학생은 지도교수 상담이 먼저예요. 부득이하면 개강 31~50일에 등록금 2/3 반환으로 신청 가능해요. 질병·육아 서류는 학사팀에 내요.",
-   "en": "General leave: from semester end to 1 month after start (Mar 30 / Sep 30); enrolled students consult their advisor first. Days 31–50 possible with 2/3 refund. Medical/childcare documents go to Academic Affairs."
+   "ko": "메뉴 이름이 '휴학'이 아니라 '학적변동신청'이라 수업·수강 쪽에서 찾다가 헤매기 쉬워요(학우 테스트). 일반휴학은 학기 종료부터 개강 후 1개월(3/30, 9/30)까지, 재학생은 지도교수 상담이 먼저예요. 부득이하면 개강 31~50일에 등록금 2/3 반환으로 신청 가능해요. 질병·육아 서류는 학사팀에 내요.",
+   "en": "The menu is called 'Status change request', not 'leave', so it's easy to look in the wrong place (student test). General leave: from semester end to 1 month after start (Mar 30 / Sep 30); enrolled students consult their advisor first. Days 31–50 possible with 2/3 refund. Medical/childcare documents go to Academic Affairs."
   },
   "contact": {
    "ko": "학사팀 · 1899-3700",
